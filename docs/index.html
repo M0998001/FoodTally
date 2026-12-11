@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="foodtally-build" content="2.0.0">
   <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -13,14 +14,16 @@
   <link rel="apple-touch-icon" href="icons/icon-180.png">
   <link rel="icon" type="image/png" href="icons/icon-192.png">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2.0.0">
   <title>FoodTally</title>
 </head>
 <body>
-  <main id="screen" aria-live="polite"></main>
+  <main id="screen">
+    <div class="boot" id="boot-msg"><div class="spinner"></div><p>Starting FoodTally…</p></div>
+  </main>
 
   <nav id="tabbar" aria-label="Sections">
-    <button class="tab" data-action="tab" data-tab="today">
+    <button class="tab" data-action="tab" data-tab="diary">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5v6.5a2 2 0 0 0 2 2v10.5M4 2.5V8M8 2.5V8M18 2.5c-2.2 0-3.5 3-3.5 7.5H18v11.5"/></svg>
       <span>Today</span>
     </button>
@@ -40,8 +43,46 @@
 
   <div id="sheet-root"></div>
   <div id="toast" role="status" aria-live="polite"></div>
-  <input type="file" id="restore-input" accept="application/json,.json" hidden>
+  <input type="file" id="restore-input" accept="application/json,.json,.txt" hidden>
 
-  <script src="app.js"></script>
+  <noscript><p style="padding:24px">FoodTally needs JavaScript turned on.</p></noscript>
+
+  <!-- Startup watchdog: if the app code can't load or crashes while starting, show what to do
+       instead of a blank screen. Uses no modules so it works on old or broken caches. -->
+  <script>
+    (function () {
+      var shown = false;
+      function show(detail) {
+        if (shown || window.__foodtallyBooted) return;
+        shown = true;
+        var el = document.getElementById('screen');
+        el.innerHTML = '<section class="card startup-error"><h2 class="card-title">FoodTally couldn’t start</h2>' +
+          '<p class="muted">' + String(detail || 'The app files didn’t load.').replace(/[<>&]/g, '') + '</p>' +
+          '<p class="muted">Your saved log is not affected.</p>' +
+          '<div class="stack"><button class="btn" id="boot-reload">Reload</button>' +
+          '<button class="btn secondary" id="boot-reset">Reload fresh app files</button></div></section>';
+        document.getElementById('boot-reload').onclick = function () { location.reload(); };
+        document.getElementById('boot-reset').onclick = function () {
+          // Clears only FoodTally's cached app files (never your data), then reloads.
+          var jobs = [];
+          if (window.caches) jobs.push(caches.keys().then(function (keys) {
+            return Promise.all(keys.filter(function (k) { return k.indexOf('foodtally-') === 0; }).map(function (k) { return caches.delete(k); }));
+          }));
+          if (navigator.serviceWorker) jobs.push(navigator.serviceWorker.getRegistrations().then(function (regs) {
+            return Promise.all(regs.map(function (r) { return r.unregister(); }));
+          }));
+          Promise.all(jobs).then(function () { location.reload(); }, function () { location.reload(); });
+        };
+      }
+      window.__foodtallyFatal = show;
+      window.addEventListener('error', function (e) {
+        if (!window.__foodtallyBooted && (e.target && e.target.tagName === 'SCRIPT' || e.message)) show(e.message || 'An app file failed to load.');
+      }, true);
+      setTimeout(function () {
+        if (!window.__foodtallyStarted) show('The app files didn’t load. Check your connection and reload.');
+      }, 8000);
+    })();
+  </script>
+  <script type="module" src="js/app.js?v=2.0.0"></script>
 </body>
 </html>
