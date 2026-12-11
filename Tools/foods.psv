@@ -1,5 +1,6 @@
 # FoodTally built-in food list. Pipe-separated. Nutrient values are per 100 g (or 100 ml for drinks).
 # Values are approximate averages based on typical USDA FoodData Central figures.
+# Drinks (category Beverages) are per 100 ml with serving sizes in ml.
 # Columns: name|category|serving|serving_grams|kcal|protein_g|carbs_g|fat_g|sat_fat_g|sugar_g|fiber_g|sodium_mg|cholesterol_mg
 # Leave a field empty if unknown. Run `python3 Tools/build_foods.py` after editing to regenerate FoodTally/Resources/foods.json.
 Apple|Fruits|1 medium|182|52|0.3|13.8|0.2|0|10.4|2.4|1|0

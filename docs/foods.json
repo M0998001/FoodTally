@@ -12,7 +12,8 @@
   "sugar": 10.4,
   "fiber": 2.4,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Banana",
@@ -27,7 +28,8 @@
   "sugar": 12.2,
   "fiber": 2.6,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Orange",
@@ -42,7 +44,8 @@
   "sugar": 9.4,
   "fiber": 2.4,
   "sodium": 0.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Strawberries",
@@ -57,7 +60,8 @@
   "sugar": 4.9,
   "fiber": 2.0,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Blueberries",
@@ -72,7 +76,8 @@
   "sugar": 10.0,
   "fiber": 2.4,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Raspberries",
@@ -87,7 +92,8 @@
   "sugar": 4.4,
   "fiber": 6.5,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Blackberries",
@@ -102,7 +108,8 @@
   "sugar": 4.9,
   "fiber": 5.3,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Grapes",
@@ -117,7 +124,8 @@
   "sugar": 15.5,
   "fiber": 0.9,
   "sodium": 2.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Watermelon",
@@ -132,7 +140,8 @@
   "sugar": 6.2,
   "fiber": 0.4,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Cantaloupe",
@@ -147,7 +156,8 @@
   "sugar": 7.9,
   "fiber": 0.9,
   "sodium": 16.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Honeydew melon",
@@ -162,7 +172,8 @@
   "sugar": 8.1,
   "fiber": 0.8,
   "sodium": 18.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Pineapple",
@@ -177,7 +188,8 @@
   "sugar": 9.9,
   "fiber": 1.4,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Mango",
@@ -192,7 +204,8 @@
   "sugar": 13.7,
   "fiber": 1.6,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Peach",
@@ -207,7 +220,8 @@
   "sugar": 8.4,
   "fiber": 1.5,
   "sodium": 0.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Pear",
@@ -222,7 +236,8 @@
   "sugar": 9.8,
   "fiber": 3.1,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Plum",
@@ -237,7 +252,8 @@
   "sugar": 9.9,
   "fiber": 1.4,
   "sodium": 0.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Cherries",
@@ -252,7 +268,8 @@
   "sugar": 12.8,
   "fiber": 2.1,
   "sodium": 0.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Kiwi",
@@ -267,7 +284,8 @@
   "sugar": 9.0,
   "fiber": 3.0,
   "sodium": 3.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Avocado",
@@ -282,7 +300,8 @@
   "sugar": 0.7,
   "fiber": 6.7,
   "sodium": 7.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Grapefruit",
@@ -297,7 +316,8 @@
   "sugar": 6.9,
   "fiber": 1.6,
   "sodium": 0.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Lemon",
@@ -312,7 +332,8 @@
   "sugar": 2.5,
   "fiber": 2.8,
   "sodium": 2.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Lime",
@@ -327,7 +348,8 @@
   "sugar": 1.7,
   "fiber": 2.8,
   "sodium": 2.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Clementine (tangerine)",
@@ -342,7 +364,8 @@
   "sugar": 9.2,
   "fiber": 1.7,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Pomegranate seeds",
@@ -357,7 +380,8 @@
   "sugar": 13.7,
   "fiber": 4.0,
   "sodium": 3.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Papaya",
@@ -372,7 +396,8 @@
   "sugar": 7.8,
   "fiber": 1.7,
   "sodium": 8.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Apricot",
@@ -387,7 +412,8 @@
   "sugar": 9.2,
   "fiber": 2.0,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Fig (fresh)",
@@ -402,7 +428,8 @@
   "sugar": 16.3,
   "fiber": 2.9,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Raisins",
@@ -417,7 +444,8 @@
   "sugar": 59.2,
   "fiber": 3.7,
   "sodium": 11.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Dates (Medjool)",
@@ -432,7 +460,8 @@
   "sugar": 66.5,
   "fiber": 6.7,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Dried cranberries",
@@ -447,7 +476,8 @@
   "sugar": 65.0,
   "fiber": 5.3,
   "sodium": 5.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Applesauce (unsweetened)",
@@ -462,7 +492,8 @@
   "sugar": 9.4,
   "fiber": 1.1,
   "sodium": 2.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Broccoli (raw)",
@@ -477,7 +508,8 @@
   "sugar": 1.7,
   "fiber": 2.6,
   "sodium": 33.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Broccoli (cooked)",
@@ -492,7 +524,8 @@
   "sugar": 1.4,
   "fiber": 3.3,
   "sodium": 41.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Carrot (raw)",
@@ -507,7 +540,8 @@
   "sugar": 4.7,
   "fiber": 2.8,
   "sodium": 69.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Baby carrots",
@@ -522,7 +556,8 @@
   "sugar": 4.8,
   "fiber": 2.9,
   "sodium": 78.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Spinach (raw)",
@@ -537,7 +572,8 @@
   "sugar": 0.4,
   "fiber": 2.2,
   "sodium": 79.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Spinach (cooked)",
@@ -552,7 +588,8 @@
   "sugar": 0.4,
   "fiber": 2.4,
   "sodium": 70.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Kale (raw)",
@@ -567,7 +604,8 @@
   "sugar": 1.0,
   "fiber": 4.1,
   "sodium": 53.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Romaine lettuce",
@@ -582,7 +620,8 @@
   "sugar": 1.2,
   "fiber": 2.1,
   "sodium": 8.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Iceberg lettuce",
@@ -597,7 +636,8 @@
   "sugar": 2.0,
   "fiber": 1.2,
   "sodium": 10.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Mixed salad greens",
@@ -612,7 +652,8 @@
   "sugar": 0.5,
   "fiber": 2.0,
   "sodium": 30.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Tomato",
@@ -627,7 +668,8 @@
   "sugar": 2.6,
   "fiber": 1.2,
   "sodium": 5.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Cherry tomatoes",
@@ -642,7 +684,8 @@
   "sugar": 2.6,
   "fiber": 1.2,
   "sodium": 5.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Cucumber",
@@ -657,7 +700,8 @@
   "sugar": 1.7,
   "fiber": 0.5,
   "sodium": 2.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Bell pepper (red)",
@@ -672,7 +716,8 @@
   "sugar": 4.2,
   "fiber": 2.1,
   "sodium": 4.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Bell pepper (green)",
@@ -687,7 +732,8 @@
   "sugar": 2.4,
   "fiber": 1.7,
   "sodium": 3.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Onion",
@@ -702,7 +748,8 @@
   "sugar": 4.2,
   "fiber": 1.7,
   "sodium": 4.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Garlic",
@@ -717,7 +764,8 @@
   "sugar": 1.0,
   "fiber": 2.1,
   "sodium": 17.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Potato (baked with skin)",
@@ -732,7 +780,8 @@
   "sugar": 1.2,
   "fiber": 2.2,
   "sodium": 10.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Sweet potato (baked)",
@@ -747,7 +796,8 @@
   "sugar": 6.5,
   "fiber": 3.3,
   "sodium": 36.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Mashed potatoes",
@@ -762,7 +812,8 @@
   "sugar": 1.5,
   "fiber": 1.5,
   "sodium": 300.0,
-  "cholesterol": 10.0
+  "cholesterol": 10.0,
+  "unit": "g"
  },
  {
   "name": "French fries",
@@ -777,7 +828,8 @@
   "sugar": 0.3,
   "fiber": 3.8,
   "sodium": 210.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Hash browns",
@@ -792,7 +844,8 @@
   "sugar": 0.4,
   "fiber": 3.2,
   "sodium": 330.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Onion rings",
@@ -807,7 +860,8 @@
   "sugar": 4.4,
   "fiber": 2.4,
   "sodium": 380.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Sweet corn (cooked)",
@@ -822,7 +876,8 @@
   "sugar": 4.5,
   "fiber": 2.4,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Green beans (cooked)",
@@ -837,7 +892,8 @@
   "sugar": 1.6,
   "fiber": 3.2,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Green peas (cooked)",
@@ -852,7 +908,8 @@
   "sugar": 5.9,
   "fiber": 5.5,
   "sodium": 3.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Cauliflower (raw)",
@@ -867,7 +924,8 @@
   "sugar": 1.9,
   "fiber": 2.0,
   "sodium": 30.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Brussels sprouts (cooked)",
@@ -882,7 +940,8 @@
   "sugar": 1.7,
   "fiber": 2.6,
   "sodium": 21.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Asparagus (cooked)",
@@ -897,7 +956,8 @@
   "sugar": 1.3,
   "fiber": 2.0,
   "sodium": 14.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Zucchini (cooked)",
@@ -912,7 +972,8 @@
   "sugar": 1.7,
   "fiber": 1.0,
   "sodium": 3.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Mushrooms (white, raw)",
@@ -927,7 +988,8 @@
   "sugar": 2.0,
   "fiber": 1.0,
   "sodium": 5.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Celery",
@@ -942,7 +1004,8 @@
   "sugar": 1.3,
   "fiber": 1.6,
   "sodium": 80.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Cabbage (raw)",
@@ -957,7 +1020,8 @@
   "sugar": 3.2,
   "fiber": 2.5,
   "sodium": 18.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Eggplant (cooked)",
@@ -972,7 +1036,8 @@
   "sugar": 3.2,
   "fiber": 2.5,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Beets (cooked)",
@@ -987,7 +1052,8 @@
   "sugar": 8.0,
   "fiber": 2.0,
   "sodium": 77.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Edamame",
@@ -1002,7 +1068,8 @@
   "sugar": 2.2,
   "fiber": 5.2,
   "sodium": 6.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Mixed vegetables (frozen, cooked)",
@@ -1017,7 +1084,8 @@
   "sugar": 3.1,
   "fiber": 4.4,
   "sodium": 35.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Salsa",
@@ -1032,7 +1100,8 @@
   "sugar": 4.0,
   "fiber": 1.9,
   "sodium": 600.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Dill pickle",
@@ -1047,7 +1116,8 @@
   "sugar": 1.1,
   "fiber": 1.0,
   "sodium": 875.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Guacamole",
@@ -1062,7 +1132,8 @@
   "sugar": 1.0,
   "fiber": 6.0,
   "sodium": 250.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Coleslaw",
@@ -1077,7 +1148,8 @@
   "sugar": 12.0,
   "fiber": 1.8,
   "sodium": 230.0,
-  "cholesterol": 10.0
+  "cholesterol": 10.0,
+  "unit": "g"
  },
  {
   "name": "Potato salad",
@@ -1092,7 +1164,8 @@
   "sugar": 2.7,
   "fiber": 1.3,
   "sodium": 532.0,
-  "cholesterol": 68.0
+  "cholesterol": 68.0,
+  "unit": "g"
  },
  {
   "name": "Garden salad (no dressing)",
@@ -1107,7 +1180,8 @@
   "sugar": 1.8,
   "fiber": 1.3,
   "sodium": 25.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Caesar salad (with dressing)",
@@ -1122,7 +1196,8 @@
   "sugar": 1.6,
   "fiber": 1.5,
   "sodium": 400.0,
-  "cholesterol": 15.0
+  "cholesterol": 15.0,
+  "unit": "g"
  },
  {
   "name": "White bread",
@@ -1137,7 +1212,8 @@
   "sugar": 5.7,
   "fiber": 2.7,
   "sodium": 490.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Whole wheat bread",
@@ -1152,7 +1228,8 @@
   "sugar": 4.4,
   "fiber": 6.0,
   "sodium": 450.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Sourdough bread",
@@ -1167,7 +1244,8 @@
   "sugar": 4.0,
   "fiber": 2.2,
   "sodium": 602.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Bagel (plain)",
@@ -1182,7 +1260,8 @@
   "sugar": 5.5,
   "fiber": 2.1,
   "sodium": 443.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "English muffin",
@@ -1197,7 +1276,8 @@
   "sugar": 3.6,
   "fiber": 3.5,
   "sodium": 425.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Croissant",
@@ -1212,7 +1292,8 @@
   "sugar": 11.3,
   "fiber": 2.6,
   "sodium": 467.0,
-  "cholesterol": 67.0
+  "cholesterol": 67.0,
+  "unit": "g"
  },
  {
   "name": "Flour tortilla",
@@ -1227,7 +1308,8 @@
   "sugar": 2.5,
   "fiber": 3.0,
   "sodium": 650.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Corn tortilla",
@@ -1242,7 +1324,8 @@
   "sugar": 0.9,
   "fiber": 6.3,
   "sodium": 45.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Pita bread",
@@ -1257,7 +1340,8 @@
   "sugar": 1.3,
   "fiber": 2.2,
   "sodium": 536.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Hamburger bun",
@@ -1272,7 +1356,8 @@
   "sugar": 6.9,
   "fiber": 2.0,
   "sodium": 475.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Hot dog bun",
@@ -1287,7 +1372,8 @@
   "sugar": 6.9,
   "fiber": 2.0,
   "sodium": 475.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Dinner roll",
@@ -1302,7 +1388,8 @@
   "sugar": 6.0,
   "fiber": 2.0,
   "sodium": 500.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "White rice (cooked)",
@@ -1317,7 +1404,8 @@
   "sugar": 0.1,
   "fiber": 0.4,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Brown rice (cooked)",
@@ -1332,7 +1420,8 @@
   "sugar": 0.2,
   "fiber": 1.6,
   "sodium": 4.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Fried rice",
@@ -1347,7 +1436,8 @@
   "sugar": 0.5,
   "fiber": 1.0,
   "sodium": 400.0,
-  "cholesterol": 50.0
+  "cholesterol": 50.0,
+  "unit": "g"
  },
  {
   "name": "Quinoa (cooked)",
@@ -1362,7 +1452,8 @@
   "sugar": 0.9,
   "fiber": 2.8,
   "sodium": 7.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Pasta (cooked)",
@@ -1377,7 +1468,8 @@
   "sugar": 0.6,
   "fiber": 1.8,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Whole wheat pasta (cooked)",
@@ -1392,7 +1484,8 @@
   "sugar": 0.8,
   "fiber": 3.9,
   "sodium": 4.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Egg noodles (cooked)",
@@ -1407,7 +1500,8 @@
   "sugar": 0.4,
   "fiber": 1.2,
   "sodium": 5.0,
-  "cholesterol": 29.0
+  "cholesterol": 29.0,
+  "unit": "g"
  },
  {
   "name": "Instant ramen (with seasoning)",
@@ -1422,7 +1516,8 @@
   "sugar": 2.0,
   "fiber": 2.5,
   "sodium": 1760.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Oatmeal (cooked with water)",
@@ -1437,7 +1532,8 @@
   "sugar": 0.3,
   "fiber": 1.7,
   "sodium": 49.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Rolled oats (dry)",
@@ -1452,7 +1548,8 @@
   "sugar": 1.0,
   "fiber": 10.1,
   "sodium": 6.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Couscous (cooked)",
@@ -1467,7 +1564,8 @@
   "sugar": 0.1,
   "fiber": 1.4,
   "sodium": 5.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Toasted oat cereal",
@@ -1482,7 +1580,8 @@
   "sugar": 4.4,
   "fiber": 10.0,
   "sodium": 500.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Corn flakes",
@@ -1497,7 +1596,8 @@
   "sugar": 9.5,
   "fiber": 3.3,
   "sodium": 729.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Bran flakes",
@@ -1512,7 +1612,8 @@
   "sugar": 17.0,
   "fiber": 16.0,
   "sodium": 600.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Granola",
@@ -1527,7 +1628,8 @@
   "sugar": 19.8,
   "fiber": 5.3,
   "sodium": 26.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Pancake",
@@ -1542,7 +1644,8 @@
   "sugar": 5.0,
   "fiber": 0.9,
   "sodium": 439.0,
-  "cholesterol": 59.0
+  "cholesterol": 59.0,
+  "unit": "g"
  },
  {
   "name": "Waffle (frozen, toasted)",
@@ -1557,7 +1660,8 @@
   "sugar": 4.7,
   "fiber": 2.3,
   "sodium": 539.0,
-  "cholesterol": 15.0
+  "cholesterol": 15.0,
+  "unit": "g"
  },
  {
   "name": "French toast",
@@ -1572,7 +1676,8 @@
   "sugar": 4.0,
   "fiber": 1.0,
   "sodium": 479.0,
-  "cholesterol": 116.0
+  "cholesterol": 116.0,
+  "unit": "g"
  },
  {
   "name": "Saltine crackers",
@@ -1587,7 +1692,8 @@
   "sugar": 1.3,
   "fiber": 2.8,
   "sodium": 950.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Graham crackers",
@@ -1602,7 +1708,8 @@
   "sugar": 24.3,
   "fiber": 3.4,
   "sodium": 460.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Muffin (blueberry)",
@@ -1617,7 +1724,8 @@
   "sugar": 27.0,
   "fiber": 1.4,
   "sodium": 300.0,
-  "cholesterol": 40.0
+  "cholesterol": 40.0,
+  "unit": "g"
  },
  {
   "name": "Donut (glazed)",
@@ -1632,7 +1740,8 @@
   "sugar": 23.0,
   "fiber": 1.3,
   "sodium": 317.0,
-  "cholesterol": 7.0
+  "cholesterol": 7.0,
+  "unit": "g"
  },
  {
   "name": "Pizza (cheese)",
@@ -1647,7 +1756,8 @@
   "sugar": 3.6,
   "fiber": 2.3,
   "sodium": 598.0,
-  "cholesterol": 17.0
+  "cholesterol": 17.0,
+  "unit": "g"
  },
  {
   "name": "Pizza (pepperoni)",
@@ -1662,7 +1772,8 @@
   "sugar": 3.5,
   "fiber": 2.0,
   "sodium": 640.0,
-  "cholesterol": 23.0
+  "cholesterol": 23.0,
+  "unit": "g"
  },
  {
   "name": "Chicken breast (grilled, skinless)",
@@ -1677,7 +1788,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 74.0,
-  "cholesterol": 85.0
+  "cholesterol": 85.0,
+  "unit": "g"
  },
  {
   "name": "Chicken thigh (roasted, skinless)",
@@ -1692,7 +1804,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 88.0,
-  "cholesterol": 130.0
+  "cholesterol": 130.0,
+  "unit": "g"
  },
  {
   "name": "Chicken drumstick (with skin)",
@@ -1707,7 +1820,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 90.0,
-  "cholesterol": 92.0
+  "cholesterol": 92.0,
+  "unit": "g"
  },
  {
   "name": "Chicken wing (roasted, with skin)",
@@ -1722,7 +1836,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 82.0,
-  "cholesterol": 141.0
+  "cholesterol": 141.0,
+  "unit": "g"
  },
  {
   "name": "Fried chicken breast (breaded)",
@@ -1737,7 +1852,8 @@
   "sugar": 0.0,
   "fiber": 0.4,
   "sodium": 500.0,
-  "cholesterol": 85.0
+  "cholesterol": 85.0,
+  "unit": "g"
  },
  {
   "name": "Rotisserie chicken",
@@ -1752,7 +1868,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 380.0,
-  "cholesterol": 115.0
+  "cholesterol": 115.0,
+  "unit": "g"
  },
  {
   "name": "Chicken nuggets",
@@ -1767,7 +1884,8 @@
   "sugar": 0.4,
   "fiber": 0.9,
   "sodium": 540.0,
-  "cholesterol": 40.0
+  "cholesterol": 40.0,
+  "unit": "g"
  },
  {
   "name": "Turkey breast (roasted)",
@@ -1782,7 +1900,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 55.0,
-  "cholesterol": 80.0
+  "cholesterol": 80.0,
+  "unit": "g"
  },
  {
   "name": "Deli turkey",
@@ -1797,7 +1916,8 @@
   "sugar": 3.5,
   "fiber": 0.5,
   "sodium": 1015.0,
-  "cholesterol": 43.0
+  "cholesterol": 43.0,
+  "unit": "g"
  },
  {
   "name": "Ground turkey (93% lean, cooked)",
@@ -1812,7 +1932,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 75.0,
-  "cholesterol": 88.0
+  "cholesterol": 88.0,
+  "unit": "g"
  },
  {
   "name": "Ground beef (80/20, cooked)",
@@ -1827,7 +1948,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 82.0,
-  "cholesterol": 90.0
+  "cholesterol": 90.0,
+  "unit": "g"
  },
  {
   "name": "Ground beef (90/10, cooked)",
@@ -1842,7 +1964,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 76.0,
-  "cholesterol": 85.0
+  "cholesterol": 85.0,
+  "unit": "g"
  },
  {
   "name": "Sirloin steak (grilled)",
@@ -1857,7 +1980,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 60.0,
-  "cholesterol": 89.0
+  "cholesterol": 89.0,
+  "unit": "g"
  },
  {
   "name": "Ribeye steak (grilled)",
@@ -1872,7 +1996,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 59.0,
-  "cholesterol": 80.0
+  "cholesterol": 80.0,
+  "unit": "g"
  },
  {
   "name": "Pork chop (cooked)",
@@ -1887,7 +2012,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 63.0,
-  "cholesterol": 82.0
+  "cholesterol": 82.0,
+  "unit": "g"
  },
  {
   "name": "Pork tenderloin (roasted)",
@@ -1902,7 +2028,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 57.0,
-  "cholesterol": 73.0
+  "cholesterol": 73.0,
+  "unit": "g"
  },
  {
   "name": "Bacon (cooked)",
@@ -1917,7 +2044,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 1717.0,
-  "cholesterol": 110.0
+  "cholesterol": 110.0,
+  "unit": "g"
  },
  {
   "name": "Ham (sliced)",
@@ -1932,7 +2060,8 @@
   "sugar": 0.5,
   "fiber": 0.0,
   "sodium": 1200.0,
-  "cholesterol": 50.0
+  "cholesterol": 50.0,
+  "unit": "g"
  },
  {
   "name": "Pork sausage link (cooked)",
@@ -1947,7 +2076,8 @@
   "sugar": 0.5,
   "fiber": 0.0,
   "sodium": 800.0,
-  "cholesterol": 80.0
+  "cholesterol": 80.0,
+  "unit": "g"
  },
  {
   "name": "Hot dog (beef frank)",
@@ -1962,7 +2092,8 @@
   "sugar": 1.6,
   "fiber": 0.0,
   "sodium": 1000.0,
-  "cholesterol": 50.0
+  "cholesterol": 50.0,
+  "unit": "g"
  },
  {
   "name": "Pepperoni",
@@ -1977,7 +2108,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 1580.0,
-  "cholesterol": 97.0
+  "cholesterol": 97.0,
+  "unit": "g"
  },
  {
   "name": "Salami",
@@ -1992,7 +2124,8 @@
   "sugar": 1.0,
   "fiber": 0.0,
   "sodium": 1740.0,
-  "cholesterol": 80.0
+  "cholesterol": 80.0,
+  "unit": "g"
  },
  {
   "name": "Lamb (roasted)",
@@ -2007,7 +2140,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 72.0,
-  "cholesterol": 93.0
+  "cholesterol": 93.0,
+  "unit": "g"
  },
  {
   "name": "Beef jerky",
@@ -2022,7 +2156,8 @@
   "sugar": 9.0,
   "fiber": 1.8,
   "sodium": 2081.0,
-  "cholesterol": 48.0
+  "cholesterol": 48.0,
+  "unit": "g"
  },
  {
   "name": "Salmon (baked)",
@@ -2037,7 +2172,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 61.0,
-  "cholesterol": 63.0
+  "cholesterol": 63.0,
+  "unit": "g"
  },
  {
   "name": "Tuna (canned in water)",
@@ -2052,7 +2188,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 300.0,
-  "cholesterol": 30.0
+  "cholesterol": 30.0,
+  "unit": "g"
  },
  {
   "name": "Shrimp (cooked)",
@@ -2067,7 +2204,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 111.0,
-  "cholesterol": 189.0
+  "cholesterol": 189.0,
+  "unit": "g"
  },
  {
   "name": "Cod (baked)",
@@ -2082,7 +2220,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 78.0,
-  "cholesterol": 55.0
+  "cholesterol": 55.0,
+  "unit": "g"
  },
  {
   "name": "Tilapia (baked)",
@@ -2097,7 +2236,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 56.0,
-  "cholesterol": 57.0
+  "cholesterol": 57.0,
+  "unit": "g"
  },
  {
   "name": "Sardines (canned in oil)",
@@ -2112,7 +2252,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 307.0,
-  "cholesterol": 142.0
+  "cholesterol": 142.0,
+  "unit": "g"
  },
  {
   "name": "California roll",
@@ -2127,7 +2268,8 @@
   "sugar": 3.0,
   "fiber": 1.0,
   "sodium": 428.0,
-  "cholesterol": 3.0
+  "cholesterol": 3.0,
+  "unit": "g"
  },
  {
   "name": "Egg (large, raw)",
@@ -2142,7 +2284,8 @@
   "sugar": 0.4,
   "fiber": 0.0,
   "sodium": 142.0,
-  "cholesterol": 372.0
+  "cholesterol": 372.0,
+  "unit": "g"
  },
  {
   "name": "Egg (hard-boiled)",
@@ -2157,7 +2300,8 @@
   "sugar": 1.1,
   "fiber": 0.0,
   "sodium": 124.0,
-  "cholesterol": 373.0
+  "cholesterol": 373.0,
+  "unit": "g"
  },
  {
   "name": "Egg (fried)",
@@ -2172,7 +2316,8 @@
   "sugar": 0.4,
   "fiber": 0.0,
   "sodium": 207.0,
-  "cholesterol": 401.0
+  "cholesterol": 401.0,
+  "unit": "g"
  },
  {
   "name": "Scrambled eggs",
@@ -2187,7 +2332,8 @@
   "sugar": 1.4,
   "fiber": 0.0,
   "sodium": 145.0,
-  "cholesterol": 277.0
+  "cholesterol": 277.0,
+  "unit": "g"
  },
  {
   "name": "Egg white",
@@ -2202,7 +2348,8 @@
   "sugar": 0.7,
   "fiber": 0.0,
   "sodium": 166.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Milk (whole)",
@@ -2217,7 +2364,8 @@
   "sugar": 4.8,
   "fiber": 0.0,
   "sodium": 43.0,
-  "cholesterol": 10.0
+  "cholesterol": 10.0,
+  "unit": "g"
  },
  {
   "name": "Milk (2%)",
@@ -2232,7 +2380,8 @@
   "sugar": 4.8,
   "fiber": 0.0,
   "sodium": 47.0,
-  "cholesterol": 8.0
+  "cholesterol": 8.0,
+  "unit": "g"
  },
  {
   "name": "Milk (skim)",
@@ -2247,7 +2396,8 @@
   "sugar": 5.0,
   "fiber": 0.0,
   "sodium": 42.0,
-  "cholesterol": 2.0
+  "cholesterol": 2.0,
+  "unit": "g"
  },
  {
   "name": "Chocolate milk (low-fat)",
@@ -2262,7 +2412,8 @@
   "sugar": 10.0,
   "fiber": 0.3,
   "sodium": 60.0,
-  "cholesterol": 4.0
+  "cholesterol": 4.0,
+  "unit": "g"
  },
  {
   "name": "Almond milk (unsweetened)",
@@ -2277,7 +2428,8 @@
   "sugar": 0.0,
   "fiber": 0.2,
   "sodium": 72.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Oat milk",
@@ -2292,7 +2444,8 @@
   "sugar": 1.7,
   "fiber": 0.8,
   "sodium": 42.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Soy milk",
@@ -2307,7 +2460,8 @@
   "sugar": 4.0,
   "fiber": 0.6,
   "sodium": 51.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Cheddar cheese",
@@ -2322,7 +2476,8 @@
   "sugar": 0.5,
   "fiber": 0.0,
   "sodium": 621.0,
-  "cholesterol": 105.0
+  "cholesterol": 105.0,
+  "unit": "g"
  },
  {
   "name": "Mozzarella (part-skim)",
@@ -2337,7 +2492,8 @@
   "sugar": 1.1,
   "fiber": 0.0,
   "sodium": 619.0,
-  "cholesterol": 64.0
+  "cholesterol": 64.0,
+  "unit": "g"
  },
  {
   "name": "String cheese",
@@ -2352,7 +2508,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 714.0,
-  "cholesterol": 54.0
+  "cholesterol": 54.0,
+  "unit": "g"
  },
  {
   "name": "Swiss cheese",
@@ -2367,7 +2524,8 @@
   "sugar": 1.3,
   "fiber": 0.0,
   "sodium": 192.0,
-  "cholesterol": 92.0
+  "cholesterol": 92.0,
+  "unit": "g"
  },
  {
   "name": "American cheese",
@@ -2382,7 +2540,8 @@
   "sugar": 2.3,
   "fiber": 0.0,
   "sodium": 1671.0,
-  "cholesterol": 100.0
+  "cholesterol": 100.0,
+  "unit": "g"
  },
  {
   "name": "Parmesan (grated)",
@@ -2397,7 +2556,8 @@
   "sugar": 0.1,
   "fiber": 0.0,
   "sodium": 1804.0,
-  "cholesterol": 86.0
+  "cholesterol": 86.0,
+  "unit": "g"
  },
  {
   "name": "Feta cheese",
@@ -2412,7 +2572,8 @@
   "sugar": 4.1,
   "fiber": 0.0,
   "sodium": 1116.0,
-  "cholesterol": 89.0
+  "cholesterol": 89.0,
+  "unit": "g"
  },
  {
   "name": "Cream cheese",
@@ -2427,7 +2588,8 @@
   "sugar": 3.2,
   "fiber": 0.0,
   "sodium": 321.0,
-  "cholesterol": 110.0
+  "cholesterol": 110.0,
+  "unit": "g"
  },
  {
   "name": "Cottage cheese (2%)",
@@ -2442,7 +2604,8 @@
   "sugar": 4.0,
   "fiber": 0.0,
   "sodium": 308.0,
-  "cholesterol": 12.0
+  "cholesterol": 12.0,
+  "unit": "g"
  },
  {
   "name": "Greek yogurt (plain, nonfat)",
@@ -2457,7 +2620,8 @@
   "sugar": 3.2,
   "fiber": 0.0,
   "sodium": 36.0,
-  "cholesterol": 5.0
+  "cholesterol": 5.0,
+  "unit": "g"
  },
  {
   "name": "Greek yogurt (plain, whole milk)",
@@ -2472,7 +2636,8 @@
   "sugar": 4.0,
   "fiber": 0.0,
   "sodium": 35.0,
-  "cholesterol": 13.0
+  "cholesterol": 13.0,
+  "unit": "g"
  },
  {
   "name": "Yogurt (flavored, low-fat)",
@@ -2487,7 +2652,8 @@
   "sugar": 17.0,
   "fiber": 0.0,
   "sodium": 53.0,
-  "cholesterol": 5.0
+  "cholesterol": 5.0,
+  "unit": "g"
  },
  {
   "name": "Butter",
@@ -2502,7 +2668,8 @@
   "sugar": 0.1,
   "fiber": 0.0,
   "sodium": 643.0,
-  "cholesterol": 215.0
+  "cholesterol": 215.0,
+  "unit": "g"
  },
  {
   "name": "Sour cream",
@@ -2517,7 +2684,8 @@
   "sugar": 3.4,
   "fiber": 0.0,
   "sodium": 31.0,
-  "cholesterol": 59.0
+  "cholesterol": 59.0,
+  "unit": "g"
  },
  {
   "name": "Heavy cream",
@@ -2532,7 +2700,8 @@
   "sugar": 2.7,
   "fiber": 0.0,
   "sodium": 27.0,
-  "cholesterol": 113.0
+  "cholesterol": 113.0,
+  "unit": "g"
  },
  {
   "name": "Half and half",
@@ -2547,7 +2716,8 @@
   "sugar": 4.1,
   "fiber": 0.0,
   "sodium": 61.0,
-  "cholesterol": 35.0
+  "cholesterol": 35.0,
+  "unit": "g"
  },
  {
   "name": "Coffee creamer (flavored)",
@@ -2562,7 +2732,8 @@
   "sugar": 33.0,
   "fiber": 0.0,
   "sodium": 30.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Ice cream (vanilla)",
@@ -2577,7 +2748,8 @@
   "sugar": 21.2,
   "fiber": 0.7,
   "sodium": 80.0,
-  "cholesterol": 44.0
+  "cholesterol": 44.0,
+  "unit": "g"
  },
  {
   "name": "Black beans (cooked)",
@@ -2592,7 +2764,8 @@
   "sugar": 0.3,
   "fiber": 8.7,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Chickpeas (cooked)",
@@ -2607,7 +2780,8 @@
   "sugar": 4.8,
   "fiber": 7.6,
   "sodium": 7.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Kidney beans (cooked)",
@@ -2622,7 +2796,8 @@
   "sugar": 0.3,
   "fiber": 6.4,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Pinto beans (cooked)",
@@ -2637,7 +2812,8 @@
   "sugar": 0.3,
   "fiber": 9.0,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Lentils (cooked)",
@@ -2652,7 +2828,8 @@
   "sugar": 1.8,
   "fiber": 7.9,
   "sodium": 2.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Refried beans",
@@ -2667,7 +2844,8 @@
   "sugar": 0.4,
   "fiber": 5.0,
   "sodium": 400.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Baked beans",
@@ -2682,7 +2860,8 @@
   "sugar": 8.0,
   "fiber": 4.1,
   "sodium": 343.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Hummus",
@@ -2697,7 +2876,8 @@
   "sugar": 0.3,
   "fiber": 6.0,
   "sodium": 379.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Tofu (firm)",
@@ -2712,7 +2892,8 @@
   "sugar": 0.6,
   "fiber": 2.3,
   "sodium": 14.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Tempeh",
@@ -2727,7 +2908,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 9.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Peanut butter",
@@ -2742,7 +2924,8 @@
   "sugar": 9.2,
   "fiber": 6.0,
   "sodium": 459.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Almond butter",
@@ -2757,7 +2940,8 @@
   "sugar": 4.4,
   "fiber": 10.3,
   "sodium": 7.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Almonds",
@@ -2772,7 +2956,8 @@
   "sugar": 4.4,
   "fiber": 12.5,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Peanuts (dry roasted)",
@@ -2787,7 +2972,8 @@
   "sugar": 4.2,
   "fiber": 8.0,
   "sodium": 6.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Cashews",
@@ -2802,7 +2988,8 @@
   "sugar": 5.9,
   "fiber": 3.3,
   "sodium": 12.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Walnuts",
@@ -2817,7 +3004,8 @@
   "sugar": 2.6,
   "fiber": 6.7,
   "sodium": 2.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Pecans",
@@ -2832,7 +3020,8 @@
   "sugar": 4.0,
   "fiber": 9.6,
   "sodium": 0.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Pistachios",
@@ -2847,7 +3036,8 @@
   "sugar": 7.7,
   "fiber": 10.6,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Mixed nuts (salted)",
@@ -2862,7 +3052,8 @@
   "sugar": 4.5,
   "fiber": 7.0,
   "sodium": 400.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Sunflower seeds",
@@ -2877,7 +3068,8 @@
   "sugar": 2.6,
   "fiber": 8.6,
   "sodium": 9.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Chia seeds",
@@ -2892,7 +3084,8 @@
   "sugar": 0.0,
   "fiber": 34.4,
   "sodium": 16.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Ground flaxseed",
@@ -2907,7 +3100,8 @@
   "sugar": 1.6,
   "fiber": 27.3,
   "sodium": 30.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Trail mix",
@@ -2922,7 +3116,8 @@
   "sugar": 30.0,
   "fiber": 4.3,
   "sodium": 229.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Olive oil",
@@ -2937,7 +3132,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 2.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Vegetable oil",
@@ -2952,7 +3148,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 0.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Mayonnaise",
@@ -2967,7 +3164,8 @@
   "sugar": 0.6,
   "fiber": 0.0,
   "sodium": 635.0,
-  "cholesterol": 42.0
+  "cholesterol": 42.0,
+  "unit": "g"
  },
  {
   "name": "Ketchup",
@@ -2982,7 +3180,8 @@
   "sugar": 22.8,
   "fiber": 0.3,
   "sodium": 907.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Yellow mustard",
@@ -2997,7 +3196,8 @@
   "sugar": 0.9,
   "fiber": 4.0,
   "sodium": 1104.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Ranch dressing",
@@ -3012,7 +3212,8 @@
   "sugar": 4.7,
   "fiber": 0.3,
   "sodium": 900.0,
-  "cholesterol": 26.0
+  "cholesterol": 26.0,
+  "unit": "g"
  },
  {
   "name": "Italian dressing",
@@ -3027,7 +3228,8 @@
   "sugar": 10.8,
   "fiber": 0.0,
   "sodium": 993.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "BBQ sauce",
@@ -3042,7 +3244,8 @@
   "sugar": 33.2,
   "fiber": 0.9,
   "sodium": 1027.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Soy sauce",
@@ -3057,7 +3260,8 @@
   "sugar": 0.4,
   "fiber": 0.8,
   "sodium": 5493.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Hot sauce",
@@ -3072,7 +3276,8 @@
   "sugar": 1.3,
   "fiber": 0.3,
   "sodium": 2643.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Marinara sauce",
@@ -3087,7 +3292,8 @@
   "sugar": 5.5,
   "fiber": 1.8,
   "sodium": 420.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Alfredo sauce",
@@ -3102,7 +3308,8 @@
   "sugar": 1.5,
   "fiber": 0.0,
   "sodium": 600.0,
-  "cholesterol": 40.0
+  "cholesterol": 40.0,
+  "unit": "g"
  },
  {
   "name": "Pesto",
@@ -3117,7 +3324,8 @@
   "sugar": 1.0,
   "fiber": 1.5,
   "sodium": 600.0,
-  "cholesterol": 10.0
+  "cholesterol": 10.0,
+  "unit": "g"
  },
  {
   "name": "Brown gravy",
@@ -3132,7 +3340,8 @@
   "sugar": 0.4,
   "fiber": 0.4,
   "sodium": 540.0,
-  "cholesterol": 3.0
+  "cholesterol": 3.0,
+  "unit": "g"
  },
  {
   "name": "Honey",
@@ -3147,7 +3356,8 @@
   "sugar": 82.1,
   "fiber": 0.2,
   "sodium": 4.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Maple syrup",
@@ -3162,7 +3372,8 @@
   "sugar": 60.5,
   "fiber": 0.0,
   "sodium": 12.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Sugar (granulated)",
@@ -3177,7 +3388,8 @@
   "sugar": 100.0,
   "fiber": 0.0,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Jam or jelly",
@@ -3192,7 +3404,8 @@
   "sugar": 48.5,
   "fiber": 1.1,
   "sodium": 32.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Chocolate hazelnut spread",
@@ -3207,7 +3420,8 @@
   "sugar": 56.3,
   "fiber": 3.4,
   "sodium": 41.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Water",
@@ -3222,7 +3436,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 0.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "ml"
  },
  {
   "name": "Coffee (black)",
@@ -3237,7 +3452,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 2.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "ml"
  },
  {
   "name": "Latte (2% milk)",
@@ -3252,7 +3468,8 @@
   "sugar": 4.1,
   "fiber": 0.0,
   "sodium": 40.0,
-  "cholesterol": 6.0
+  "cholesterol": 6.0,
+  "unit": "ml"
  },
  {
   "name": "Cappuccino (2% milk)",
@@ -3267,7 +3484,8 @@
   "sugar": 3.0,
   "fiber": 0.0,
   "sodium": 30.0,
-  "cholesterol": 5.0
+  "cholesterol": 5.0,
+  "unit": "ml"
  },
  {
   "name": "Tea (unsweetened)",
@@ -3282,7 +3500,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 3.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "ml"
  },
  {
   "name": "Sweet tea",
@@ -3297,7 +3516,8 @@
   "sugar": 9.2,
   "fiber": 0.0,
   "sodium": 5.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "ml"
  },
  {
   "name": "Hot chocolate (made with milk)",
@@ -3312,7 +3532,8 @@
   "sugar": 9.7,
   "fiber": 1.0,
   "sodium": 44.0,
-  "cholesterol": 8.0
+  "cholesterol": 8.0,
+  "unit": "ml"
  },
  {
   "name": "Orange juice",
@@ -3327,7 +3548,8 @@
   "sugar": 8.4,
   "fiber": 0.2,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "ml"
  },
  {
   "name": "Apple juice",
@@ -3342,7 +3564,8 @@
   "sugar": 9.6,
   "fiber": 0.2,
   "sodium": 4.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "ml"
  },
  {
   "name": "Cola",
@@ -3357,7 +3580,8 @@
   "sugar": 9.0,
   "fiber": 0.0,
   "sodium": 4.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "ml"
  },
  {
   "name": "Diet soda",
@@ -3372,7 +3596,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 11.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "ml"
  },
  {
   "name": "Lemon-lime soda",
@@ -3387,7 +3612,8 @@
   "sugar": 9.8,
   "fiber": 0.0,
   "sodium": 9.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "ml"
  },
  {
   "name": "Sports drink",
@@ -3402,7 +3628,8 @@
   "sugar": 5.7,
   "fiber": 0.0,
   "sodium": 46.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "ml"
  },
  {
   "name": "Energy drink",
@@ -3417,7 +3644,8 @@
   "sugar": 11.0,
   "fiber": 0.0,
   "sodium": 42.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "ml"
  },
  {
   "name": "Fruit smoothie",
@@ -3432,7 +3660,8 @@
   "sugar": 12.0,
   "fiber": 1.0,
   "sodium": 10.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "ml"
  },
  {
   "name": "Protein shake (ready to drink)",
@@ -3447,7 +3676,8 @@
   "sugar": 0.3,
   "fiber": 0.6,
   "sodium": 70.0,
-  "cholesterol": 5.0
+  "cholesterol": 5.0,
+  "unit": "ml"
  },
  {
   "name": "Coconut water",
@@ -3462,7 +3692,8 @@
   "sugar": 2.6,
   "fiber": 1.1,
   "sodium": 105.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "ml"
  },
  {
   "name": "Beer (regular)",
@@ -3477,7 +3708,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 4.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "ml"
  },
  {
   "name": "Light beer",
@@ -3492,7 +3724,8 @@
   "sugar": 0.1,
   "fiber": 0.0,
   "sodium": 4.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "ml"
  },
  {
   "name": "Red wine",
@@ -3507,7 +3740,8 @@
   "sugar": 0.6,
   "fiber": 0.0,
   "sodium": 4.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "ml"
  },
  {
   "name": "White wine",
@@ -3522,7 +3756,8 @@
   "sugar": 1.0,
   "fiber": 0.0,
   "sodium": 5.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "ml"
  },
  {
   "name": "Liquor (vodka, whiskey, rum, 80 proof)",
@@ -3537,7 +3772,8 @@
   "sugar": 0.0,
   "fiber": 0.0,
   "sodium": 1.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "ml"
  },
  {
   "name": "Dark chocolate (70-85%)",
@@ -3552,7 +3788,8 @@
   "sugar": 24.0,
   "fiber": 10.9,
   "sodium": 20.0,
-  "cholesterol": 3.0
+  "cholesterol": 3.0,
+  "unit": "g"
  },
  {
   "name": "Milk chocolate bar",
@@ -3567,7 +3804,8 @@
   "sugar": 51.5,
   "fiber": 3.4,
   "sodium": 79.0,
-  "cholesterol": 23.0
+  "cholesterol": 23.0,
+  "unit": "g"
  },
  {
   "name": "Chocolate chip cookie",
@@ -3582,7 +3820,8 @@
   "sugar": 36.0,
   "fiber": 2.0,
   "sodium": 350.0,
-  "cholesterol": 20.0
+  "cholesterol": 20.0,
+  "unit": "g"
  },
  {
   "name": "Chocolate sandwich cookie",
@@ -3597,7 +3836,8 @@
   "sugar": 41.0,
   "fiber": 3.0,
   "sodium": 400.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Brownie",
@@ -3612,7 +3852,8 @@
   "sugar": 36.6,
   "fiber": 2.1,
   "sodium": 288.0,
-  "cholesterol": 17.0
+  "cholesterol": 17.0,
+  "unit": "g"
  },
  {
   "name": "Chocolate cake (frosted)",
@@ -3627,7 +3868,8 @@
   "sugar": 36.8,
   "fiber": 2.8,
   "sodium": 334.0,
-  "cholesterol": 42.0
+  "cholesterol": 42.0,
+  "unit": "g"
  },
  {
   "name": "Cheesecake",
@@ -3642,7 +3884,8 @@
   "sugar": 21.8,
   "fiber": 0.4,
   "sodium": 438.0,
-  "cholesterol": 55.0
+  "cholesterol": 55.0,
+  "unit": "g"
  },
  {
   "name": "Apple pie",
@@ -3657,7 +3900,8 @@
   "sugar": 15.5,
   "fiber": 1.6,
   "sodium": 266.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Granola bar (chewy)",
@@ -3672,7 +3916,8 @@
   "sugar": 29.0,
   "fiber": 4.3,
   "sodium": 270.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Protein bar",
@@ -3687,7 +3932,8 @@
   "sugar": 6.0,
   "fiber": 13.0,
   "sodium": 330.0,
-  "cholesterol": 8.0
+  "cholesterol": 8.0,
+  "unit": "g"
  },
  {
   "name": "Rice cake",
@@ -3702,7 +3948,8 @@
   "sugar": 0.9,
   "fiber": 4.2,
   "sodium": 6.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Gummy candy",
@@ -3717,7 +3964,8 @@
   "sugar": 46.0,
   "fiber": 0.0,
   "sodium": 40.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Potato chips",
@@ -3732,7 +3980,8 @@
   "sugar": 0.3,
   "fiber": 4.4,
   "sodium": 525.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Tortilla chips",
@@ -3747,7 +3996,8 @@
   "sugar": 1.0,
   "fiber": 4.6,
   "sodium": 420.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Pretzels",
@@ -3762,7 +4012,8 @@
   "sugar": 2.8,
   "fiber": 3.0,
   "sodium": 1300.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Popcorn (air-popped)",
@@ -3777,7 +4028,8 @@
   "sugar": 0.9,
   "fiber": 14.5,
   "sodium": 8.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Popcorn (buttered)",
@@ -3792,7 +4044,8 @@
   "sugar": 0.5,
   "fiber": 10.0,
   "sodium": 600.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Cheeseburger (fast food)",
@@ -3807,7 +4060,8 @@
   "sugar": 5.3,
   "fiber": 1.2,
   "sodium": 630.0,
-  "cholesterol": 34.0
+  "cholesterol": 34.0,
+  "unit": "g"
  },
  {
   "name": "Hamburger (fast food)",
@@ -3822,7 +4076,8 @@
   "sugar": 6.0,
   "fiber": 1.2,
   "sodium": 510.0,
-  "cholesterol": 30.0
+  "cholesterol": 30.0,
+  "unit": "g"
  },
  {
   "name": "Quarter-pound cheeseburger",
@@ -3837,7 +4092,8 @@
   "sugar": 5.4,
   "fiber": 1.0,
   "sodium": 550.0,
-  "cholesterol": 47.0
+  "cholesterol": 47.0,
+  "unit": "g"
  },
  {
   "name": "Fried chicken sandwich",
@@ -3852,7 +4108,8 @@
   "sugar": 3.5,
   "fiber": 1.2,
   "sodium": 590.0,
-  "cholesterol": 25.0
+  "cholesterol": 25.0,
+  "unit": "g"
  },
  {
   "name": "Grilled chicken sandwich",
@@ -3867,7 +4124,8 @@
   "sugar": 4.3,
   "fiber": 1.2,
   "sodium": 460.0,
-  "cholesterol": 40.0
+  "cholesterol": 40.0,
+  "unit": "g"
  },
  {
   "name": "Breakfast sandwich (egg & cheese)",
@@ -3882,7 +4140,8 @@
   "sugar": 2.2,
   "fiber": 1.5,
   "sodium": 550.0,
-  "cholesterol": 180.0
+  "cholesterol": 180.0,
+  "unit": "g"
  },
  {
   "name": "Grilled cheese sandwich",
@@ -3897,7 +4156,8 @@
   "sugar": 4.0,
   "fiber": 1.5,
   "sodium": 760.0,
-  "cholesterol": 40.0
+  "cholesterol": 40.0,
+  "unit": "g"
  },
  {
   "name": "Turkey sandwich",
@@ -3912,7 +4172,8 @@
   "sugar": 3.0,
   "fiber": 2.0,
   "sodium": 600.0,
-  "cholesterol": 20.0
+  "cholesterol": 20.0,
+  "unit": "g"
  },
  {
   "name": "Peanut butter & jelly sandwich",
@@ -3927,7 +4188,8 @@
   "sugar": 18.0,
   "fiber": 3.5,
   "sodium": 380.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Chicken burrito",
@@ -3942,7 +4204,8 @@
   "sugar": 1.5,
   "fiber": 2.5,
   "sodium": 470.0,
-  "cholesterol": 25.0
+  "cholesterol": 25.0,
+  "unit": "g"
  },
  {
   "name": "Beef taco (hard shell)",
@@ -3957,7 +4220,8 @@
   "sugar": 1.3,
   "fiber": 3.0,
   "sodium": 380.0,
-  "cholesterol": 28.0
+  "cholesterol": 28.0,
+  "unit": "g"
  },
  {
   "name": "Cheese quesadilla",
@@ -3972,7 +4236,8 @@
   "sugar": 2.0,
   "fiber": 1.5,
   "sodium": 600.0,
-  "cholesterol": 37.0
+  "cholesterol": 37.0,
+  "unit": "g"
  },
  {
   "name": "Nachos with cheese",
@@ -3987,7 +4252,8 @@
   "sugar": 1.8,
   "fiber": 3.0,
   "sodium": 430.0,
-  "cholesterol": 15.0
+  "cholesterol": 15.0,
+  "unit": "g"
  },
  {
   "name": "Spaghetti with meat sauce",
@@ -4002,7 +4268,8 @@
   "sugar": 2.5,
   "fiber": 1.6,
   "sodium": 280.0,
-  "cholesterol": 15.0
+  "cholesterol": 15.0,
+  "unit": "g"
  },
  {
   "name": "Macaroni and cheese",
@@ -4017,7 +4284,8 @@
   "sugar": 3.2,
   "fiber": 1.0,
   "sodium": 450.0,
-  "cholesterol": 13.0
+  "cholesterol": 13.0,
+  "unit": "g"
  },
  {
   "name": "Lasagna with meat",
@@ -4032,7 +4300,8 @@
   "sugar": 2.7,
   "fiber": 1.1,
   "sodium": 340.0,
-  "cholesterol": 25.0
+  "cholesterol": 25.0,
+  "unit": "g"
  },
  {
   "name": "Chicken noodle soup",
@@ -4047,7 +4316,8 @@
   "sugar": 0.3,
   "fiber": 0.2,
   "sodium": 350.0,
-  "cholesterol": 6.0
+  "cholesterol": 6.0,
+  "unit": "g"
  },
  {
   "name": "Tomato soup",
@@ -4062,7 +4332,8 @@
   "sugar": 4.0,
   "fiber": 0.6,
   "sodium": 270.0,
-  "cholesterol": 0.0
+  "cholesterol": 0.0,
+  "unit": "g"
  },
  {
   "name": "Clam chowder (New England)",
@@ -4077,7 +4348,8 @@
   "sugar": 0.7,
   "fiber": 0.3,
   "sodium": 350.0,
-  "cholesterol": 10.0
+  "cholesterol": 10.0,
+  "unit": "g"
  },
  {
   "name": "Chili with beans",
@@ -4092,7 +4364,8 @@
   "sugar": 1.8,
   "fiber": 3.5,
   "sodium": 400.0,
-  "cholesterol": 17.0
+  "cholesterol": 17.0,
+  "unit": "g"
  },
  {
   "name": "Beef stew",
@@ -4107,7 +4380,8 @@
   "sugar": 1.5,
   "fiber": 1.0,
   "sodium": 300.0,
-  "cholesterol": 15.0
+  "cholesterol": 15.0,
+  "unit": "g"
  },
  {
   "name": "Pad thai",
@@ -4122,7 +4396,8 @@
   "sugar": 6.0,
   "fiber": 1.3,
   "sodium": 500.0,
-  "cholesterol": 35.0
+  "cholesterol": 35.0,
+  "unit": "g"
  },
  {
   "name": "Chicken tikka masala",
@@ -4137,6 +4412,7 @@
   "sugar": 3.0,
   "fiber": 1.0,
   "sodium": 400.0,
-  "cholesterol": 40.0
+  "cholesterol": 40.0,
+  "unit": "g"
  }
 ]

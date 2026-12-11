@@ -10,6 +10,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "Tools" / "foods.psv"
 DST = ROOT / "FoodTally" / "Resources" / "foods.json"
+WEB_DST = ROOT / "docs" / "foods.json"
 
 NUMERIC = ["grams", "kcal", "protein", "carbs", "fat", "satFat",
            "sugar", "fiber", "sodium", "cholesterol"]
@@ -42,6 +43,8 @@ def main():
                 errors.append(f"line {line_no}: {small} > {big} for '{name}'")
         food = {"name": name, "category": category, "serving": serving}
         food.update({k: v for k, v in values.items() if v is not None})
+        # Drinks are measured by volume: their serving size and per-100 values are in millilitres.
+        food["unit"] = "ml" if category == "Beverages" else "g"
         foods.append(food)
 
     if errors:
@@ -49,8 +52,10 @@ def main():
         sys.exit(1)
 
     DST.parent.mkdir(parents=True, exist_ok=True)
-    DST.write_text(json.dumps(foods, indent=1, ensure_ascii=False) + "\n")
-    print(f"Wrote {len(foods)} foods to {DST.relative_to(ROOT)}")
+    text = json.dumps(foods, indent=1, ensure_ascii=False) + "\n"
+    DST.write_text(text)
+    WEB_DST.write_text(text)
+    print(f"Wrote {len(foods)} foods to {DST.relative_to(ROOT)} and {WEB_DST.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
