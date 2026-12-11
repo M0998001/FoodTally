@@ -1,5 +1,5 @@
 // Nutrition model: portions, entries, totals and goals. Pure functions, unit-tested in Node.
-import { addDays, dayKey, fmtNum, isDayKey, uid } from './util.js?v=2.0.0';
+import { addDays, dayKey, fmtNum, isDayKey, uid } from './util.js?v=2.0.1';
 
 export const MEALS = [
   { id: 'breakfast', title: 'Breakfast', icon: '🌅' },
@@ -19,6 +19,17 @@ export const NUTRIENTS = [
   { k: 'satFat', name: 'Saturated fat', unit: 'g', sub: true },
   { k: 'sodium', name: 'Sodium', unit: 'mg' },
   { k: 'chol', name: 'Cholesterol', unit: 'mg' },
+  { k: 'addedSugar', name: 'Added sugar', unit: 'g', sub: true },
+  { k: 'transFat', name: 'Trans fat', unit: 'g', sub: true },
+  { k: 'potassium', name: 'Potassium', unit: 'mg' },
+  { k: 'calcium', name: 'Calcium', unit: 'mg' },
+  { k: 'iron', name: 'Iron', unit: 'mg' },
+  { k: 'magnesium', name: 'Magnesium', unit: 'mg' },
+  { k: 'vitC', name: 'Vitamin C', unit: 'mg' },
+  { k: 'vitD', name: 'Vitamin D', unit: 'µg' },
+  { k: 'vitB12', name: 'Vitamin B12', unit: 'µg' },
+  { k: 'alcohol', name: 'Alcohol', unit: 'g' },
+  { k: 'caffeine', name: 'Caffeine', unit: 'mg' },
 ];
 export const NUTRIENT_KEYS = ['kcal', ...NUTRIENTS.map((n) => n.k)];
 
@@ -28,11 +39,12 @@ export const LIMITS = { kcal: 20000, nutrient: 100000, servings: 1000, mass: 100
 export function cleanNutrients(n) {
   if (!n || typeof n !== 'object') return null;
   if (n.kcal == null || n.kcal === '') return null;
+  if (!['number', 'string'].includes(typeof n.kcal) || String(n.kcal).trim() === '') return null;
   const kcal = Number(n.kcal);
   if (!Number.isFinite(kcal) || kcal < 0 || kcal > LIMITS.kcal * 10) return null;
   const out = { kcal };
   for (const { k } of NUTRIENTS) {
-    if (n[k] == null || n[k] === '') continue;
+    if (n[k] == null || !['number', 'string'].includes(typeof n[k]) || String(n[k]).trim() === '') continue;
     const v = Number(n[k]);
     if (Number.isFinite(v) && v >= 0 && v <= LIMITS.nutrient) out[k] = v;
   }
@@ -61,6 +73,11 @@ export function normalizeRef(src) {
     servingAmount: hasSize ? amount : null,
     servingUnit: hasSize ? unit : null,
     n,
+    ...(src.provenance && typeof src.provenance === 'object' ? { provenance: Object.fromEntries(
+      ['fdcId', 'dataType', 'gtin', 'publicationDate', 'marketCountry', 'basis', 'quality']
+        .filter((k) => ['string', 'number'].includes(typeof src.provenance[k]))
+        .map((k) => [k, String(src.provenance[k])])
+    ) } : {}),
   };
 }
 
@@ -174,6 +191,7 @@ export function itemFromEntry(e) {
     servingAmount: e.ref.servingAmount,
     servingUnit: e.ref.servingUnit,
     n: e.ref.n,
+    ...(e.ref.provenance ? { provenance: e.ref.provenance } : {}),
     last: { qty: e.qty, unit: e.unit, kcalOverride: e.kcalOverride },
   };
 }

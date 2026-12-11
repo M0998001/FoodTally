@@ -2,8 +2,8 @@
 // version-1 web app, recovery snapshots and backup files. Writes either succeed or throw.
 import {
   DEFAULT_GOAL, MEAL_IDS, cleanNutrients, clampGoal, migrateV1Entry, normalizeGoals, normalizeRef, unitsFor, validateQty,
-} from './nutrition.js?v=2.0.0';
-import { dayKey, deepClone, isDayKey, uid } from './util.js?v=2.0.0';
+} from './nutrition.js?v=2.0.1';
+import { dayKey, deepClone, isDayKey, uid } from './util.js?v=2.0.1';
 
 export const SCHEMA = 2;
 export const LEGACY_KEY = 'foodtally.v1'; // version-1 data; read for migration, never modified

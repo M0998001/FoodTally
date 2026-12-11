@@ -4,7 +4,7 @@
 // - Pages (navigations) are network-first, falling back to this version's cached copy offline.
 // - A new version installs in the background and waits; the app offers "Update" (or switches on the
 //   next launch). Only caches named "foodtally-…" are ever deleted. Saved data is never touched.
-const VERSION = '2.0.0';
+const VERSION = '2.0.1';
 const CACHE = `foodtally-${VERSION}`;
 const V = `?v=${VERSION}`;
 const ASSETS = [

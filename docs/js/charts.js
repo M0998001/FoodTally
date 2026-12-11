@@ -1,5 +1,5 @@
 // Lightweight SVG charts (no library, works offline).
-import { addDays, daysBetween, esc, fmtNum, parseDay } from './util.js?v=2.0.0';
+import { addDays, daysBetween, esc, fmtNum, parseDay } from './util.js?v=2.0.1';
 
 const shortDate = (key) => parseDay(key).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
 

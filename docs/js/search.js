@@ -1,5 +1,5 @@
 // Built-in food list loading/validation and forgiving local search. Unit-tested in Node.
-import { cleanNutrients, scaleN } from './nutrition.js?v=2.0.0';
+import { cleanNutrients, scaleN } from './nutrition.js?v=2.0.1';
 
 /* ---------------- Built-in food list ---------------- */
 
@@ -27,12 +27,14 @@ export function parseFoodList(list) {
       kcal: r.kcal, protein: r.protein, carbs: r.carbs, fat: r.fat, satFat: r.satFat,
       sugar: r.sugar, fiber: r.fiber, sodium: r.sodium, chol: r.cholesterol,
     });
+    if (!per100) { skipped.push({ index, name: r.name, reason: 'invalid nutrition' }); return; }
     foods.push({
       key,
       name: r.name.trim(),
       brand: null,
       category: r.category || null,
       source: 'builtin',
+      provenance: { quality: 'Estimated', basis: '100 ' + (r.unit === 'ml' ? 'ml' : 'g') },
       servingName: String(r.serving || '1 serving'),
       servingAmount: r.grams,
       servingUnit: r.unit === 'ml' ? 'ml' : 'g',
@@ -216,7 +218,8 @@ export function dedupeItems(items) {
   const seen = new Set();
   const out = [];
   for (const item of items) {
-    const key = [normalizeText(item.name).replace(/[^a-z0-9]+/g, ' ').trim(), normalizeText(item.brand || ''), Math.round(item.n?.kcal ?? -1), item.servingName].join('|');
+    const identity = item.provenance?.fdcId || item.provenance?.gtin;
+    const key = identity ? `source:${item.source}:${identity}` : [normalizeText(item.name).replace(/[^a-z0-9]+/g, ' ').trim(), normalizeText(item.brand || ''), item.n?.kcal ?? -1, item.servingName, item.servingAmount ?? '', item.servingUnit ?? '', JSON.stringify(Object.entries(item.n || {}).sort())].join('|');
     if (seen.has(key)) continue;
     seen.add(key);
     out.push(item);

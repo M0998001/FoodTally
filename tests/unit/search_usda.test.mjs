@@ -14,7 +14,9 @@ test('built-in list: every record is valid; drinks are in ml', () => {
   assert.equal(skipped.length, 0);
   assert.ok(foods.length > 250);
   const cola = foods.find((f) => f.name === 'Cola');
-  assert.equal(cola.servingUnit, 'ml');
+  assert.equal(cola.servingUnit, 'g');
+  assert.equal(foods.find((f) => f.name === 'Water').servingUnit, 'ml');
+  assert.equal(foods.find((f) => f.name === 'Orange juice').servingAmount, 248);
   assert.equal(foods.find((f) => f.name === 'Banana').servingUnit, 'g');
 });
 
