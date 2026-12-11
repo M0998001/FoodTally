@@ -144,7 +144,13 @@ test('CSV exports: unknown values blank, fiber and saturated fat included, formu
   const food = foodLogCsv(state).trim().split('\n');
   assert.ok(food[0].includes('fiber_g') && food[0].includes('saturated_fat_g'));
   const quick = food.find((l) => l.includes('Quick add'));
-  assert.match(quick, /,300,,,,,,,,,yes$/);
+  const columns = food[0].split(',');
+  const fields = quick.split(',');
+  assert.equal(fields.length, columns.length);
+  assert.equal(fields[columns.indexOf('calories')], '300');
+  assert.equal(fields.at(-1), 'yes');
+  assert.ok(columns.includes('addedSugar_g') && columns.includes('potassium_mg'));
+  assert.ok(fields.slice(columns.indexOf('calories') + 1, -1).every((value) => value === ''), 'every unknown nutrient is blank');
   const daily = dailyTotalsCsv(state).trim().split('\n');
   assert.ok(daily[0].includes('partial_nutrients') && daily[0].includes('calorie_goal'));
   assert.ok(daily.some((l) => l.startsWith('2026-12-10,') && l.includes('protein')), 'partial protein flagged');
