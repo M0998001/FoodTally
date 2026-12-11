@@ -26,8 +26,6 @@ jobs:
       fail-fast: false
       matrix:
         browser: [chromium, webkit]
-    # WebKit runs are informational until they have been seen passing in CI.
-    continue-on-error: ${{ matrix.browser == 'webkit' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
