@@ -1,0 +1,11 @@
+{
+  "name": "foodtally",
+  "private": true,
+  "type": "module",
+  "description": "FoodTally web app tests (the app itself has no build step).",
+  "scripts": {
+    "test": "npm run test:unit && npm run test:e2e",
+    "test:unit": "TZ=America/New_York node --test tests/unit/*.test.mjs",
+    "test:e2e": "python3 -m pytest tests/e2e -q"
+  }
+}

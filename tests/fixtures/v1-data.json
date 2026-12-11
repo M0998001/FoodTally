@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "entries": [
+    {"id": "m1a", "ts": 1796907600000, "name": "Banana", "detail": "Fruits", "meal": "breakfast", "amount": "2 × 1 medium (118 g)",
+     "n": {"kcal": 210.04, "protein": 2.596, "carbs": 53.81, "fat": 0.708, "satFat": 0.236, "sugar": 28.79, "fiber": 6.136, "sodium": 2.36, "chol": 0},
+     "manual": false, "source": "builtin"},
+    {"id": "m1b", "ts": 1796936400000, "name": "Apple Cinnamon Bar", "detail": "Acme Foods Inc.", "meal": "dinner", "amount": "40 g",
+     "n": {"kcal": 150, "fat": 4, "sodium": 100}, "manual": true, "source": "usda"},
+    {"id": "m1c", "ts": 1796940000000, "name": "Grandma lasagna", "detail": null, "meal": "dinner", "amount": "1 serving",
+     "n": {"kcal": 520, "protein": 28, "sodium": 900}, "manual": true, "source": "custom"},
+    {"id": "m1d", "ts": 1796821200000, "name": "Quick add", "detail": null, "meal": "snack", "amount": "1 serving",
+     "n": {"kcal": 300}, "manual": true, "source": "custom"}
+  ],
+  "weights": {"2026-12-09": 83.1, "2026-12-10": 82.73524828800001},
+  "customFoods": [{"id": "cf1", "name": "Grandma lasagna", "serving": "1 serving", "n": {"kcal": 520, "protein": 28, "sodium": 900}}],
+  "settings": {"goal": 1800, "trackWeight": true, "unit": "lb", "online": true, "apiKey": "", "hideInstallHint": true}
+}

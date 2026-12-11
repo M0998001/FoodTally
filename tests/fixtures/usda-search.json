@@ -1,0 +1,334 @@
+{
+ "chicken": {
+  "totalHits": 3,
+  "foods": [
+   {
+    "fdcId": 171477,
+    "description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+    "dataType": "SR Legacy",
+    "foodNutrients": [
+     {
+      "nutrientId": 1008,
+      "nutrientName": "Energy",
+      "nutrientNumber": "208",
+      "unitName": "KCAL",
+      "value": 165
+     },
+     {
+      "nutrientId": 1062,
+      "nutrientName": "Energy",
+      "nutrientNumber": "268",
+      "unitName": "kJ",
+      "value": 690
+     },
+     {
+      "nutrientId": 1003,
+      "nutrientName": "protein",
+      "unitName": "G",
+      "value": 31.02
+     },
+     {
+      "nutrientId": 1004,
+      "nutrientName": "fat",
+      "unitName": "G",
+      "value": 3.57
+     },
+     {
+      "nutrientId": 1258,
+      "nutrientName": "satFat",
+      "unitName": "G",
+      "value": 1.01
+     },
+     {
+      "nutrientId": 1093,
+      "nutrientName": "sodium",
+      "unitName": "MG",
+      "value": 74
+     },
+     {
+      "nutrientId": 1253,
+      "nutrientName": "chol",
+      "unitName": "MG",
+      "value": 85
+     },
+     {
+      "nutrientId": 1005,
+      "nutrientName": "carbs",
+      "unitName": "G",
+      "value": 0
+     }
+    ]
+   },
+   {
+    "fdcId": 2646170,
+    "description": "Chicken, breast, boneless, skinless, raw",
+    "dataType": "Foundation",
+    "foodNutrients": [
+     {
+      "nutrientId": 2047,
+      "unitName": "KCAL",
+      "value": 120
+     },
+     {
+      "nutrientId": 1003,
+      "unitName": "G",
+      "value": 22.5
+     }
+    ]
+   },
+   {
+    "fdcId": 555001,
+    "description": "GRILLED CHICKEN STRIPS",
+    "dataType": "Branded",
+    "brandOwner": "TYSON FOODS, INC.",
+    "servingSize": 84,
+    "servingSizeUnit": "g",
+    "householdServingFullText": "3 oz",
+    "foodNutrients": [
+     {
+      "nutrientId": 1008,
+      "nutrientName": "Energy",
+      "nutrientNumber": "208",
+      "unitName": "KCAL",
+      "value": 131
+     },
+     {
+      "nutrientId": 1062,
+      "nutrientName": "Energy",
+      "nutrientNumber": "268",
+      "unitName": "kJ",
+      "value": 548
+     },
+     {
+      "nutrientId": 1003,
+      "nutrientName": "protein",
+      "unitName": "G",
+      "value": 23.8
+     },
+     {
+      "nutrientId": 1004,
+      "nutrientName": "fat",
+      "unitName": "G",
+      "value": 3.57
+     },
+     {
+      "nutrientId": 1093,
+      "nutrientName": "sodium",
+      "unitName": "MG",
+      "value": 571
+     }
+    ]
+   }
+  ]
+ },
+ "eggs": {
+  "totalHits": 2,
+  "foods": [
+   {
+    "fdcId": 171287,
+    "description": "Egg, whole, raw, fresh",
+    "dataType": "SR Legacy",
+    "foodNutrients": [
+     {
+      "nutrientId": 1008,
+      "nutrientName": "Energy",
+      "nutrientNumber": "208",
+      "unitName": "KCAL",
+      "value": 143
+     },
+     {
+      "nutrientId": 1062,
+      "nutrientName": "Energy",
+      "nutrientNumber": "268",
+      "unitName": "kJ",
+      "value": 598
+     },
+     {
+      "nutrientId": 1003,
+      "nutrientName": "protein",
+      "unitName": "G",
+      "value": 12.56
+     },
+     {
+      "nutrientId": 1004,
+      "nutrientName": "fat",
+      "unitName": "G",
+      "value": 9.51
+     },
+     {
+      "nutrientId": 1005,
+      "nutrientName": "carbs",
+      "unitName": "G",
+      "value": 0.72
+     },
+     {
+      "nutrientId": 1253,
+      "nutrientName": "chol",
+      "unitName": "MG",
+      "value": 372
+     },
+     {
+      "nutrientId": 1093,
+      "nutrientName": "sodium",
+      "unitName": "MG",
+      "value": 142
+     }
+    ]
+   },
+   {
+    "fdcId": 171288,
+    "description": "Egg, whole, cooked, hard-boiled",
+    "dataType": "SR Legacy",
+    "foodNutrients": [
+     {
+      "nutrientId": 1008,
+      "nutrientName": "Energy",
+      "nutrientNumber": "208",
+      "unitName": "KCAL",
+      "value": 155
+     },
+     {
+      "nutrientId": 1062,
+      "nutrientName": "Energy",
+      "nutrientNumber": "268",
+      "unitName": "kJ",
+      "value": 649
+     },
+     {
+      "nutrientId": 1003,
+      "nutrientName": "protein",
+      "unitName": "G",
+      "value": 12.58
+     },
+     {
+      "nutrientId": 1004,
+      "nutrientName": "fat",
+      "unitName": "G",
+      "value": 10.61
+     },
+     {
+      "nutrientId": 1005,
+      "nutrientName": "carbs",
+      "unitName": "G",
+      "value": 1.12
+     }
+    ]
+   }
+  ]
+ },
+ "cheerios": {
+  "totalHits": 1,
+  "foods": [
+   {
+    "fdcId": 2041155,
+    "description": "CHEERIOS",
+    "dataType": "Branded",
+    "brandName": "CHEERIOS",
+    "brandOwner": "General Mills Sales Inc.",
+    "servingSize": 39,
+    "servingSizeUnit": "g",
+    "householdServingFullText": "1.5 cup",
+    "foodNutrients": [
+     {
+      "nutrientId": 1008,
+      "nutrientName": "Energy",
+      "nutrientNumber": "208",
+      "unitName": "KCAL",
+      "value": 359
+     },
+     {
+      "nutrientId": 1062,
+      "nutrientName": "Energy",
+      "nutrientNumber": "268",
+      "unitName": "kJ",
+      "value": 1502
+     },
+     {
+      "nutrientId": 1003,
+      "nutrientName": "protein",
+      "unitName": "G",
+      "value": 12.8
+     },
+     {
+      "nutrientId": 1004,
+      "nutrientName": "fat",
+      "unitName": "G",
+      "value": 6.41
+     },
+     {
+      "nutrientId": 1005,
+      "nutrientName": "carbs",
+      "unitName": "G",
+      "value": 74.4
+     },
+     {
+      "nutrientId": 2000,
+      "nutrientName": "sugar",
+      "unitName": "G",
+      "value": 4.49
+     },
+     {
+      "nutrientId": 1079,
+      "nutrientName": "fiber",
+      "unitName": "G",
+      "value": 10.3
+     },
+     {
+      "nutrientId": 1093,
+      "nutrientName": "sodium",
+      "unitName": "MG",
+      "value": 497
+     }
+    ]
+   }
+  ]
+ },
+ "orange juice": {
+  "totalHits": 1,
+  "foods": [
+   {
+    "fdcId": 2000001,
+    "description": "100% ORANGE JUICE",
+    "dataType": "Branded",
+    "brandOwner": "SUNNY FARMS",
+    "servingSize": 240,
+    "servingSizeUnit": "MLT",
+    "householdServingFullText": "8 fl oz",
+    "foodNutrients": [
+     {
+      "nutrientId": 1008,
+      "nutrientName": "Energy",
+      "nutrientNumber": "208",
+      "unitName": "KCAL",
+      "value": 46
+     },
+     {
+      "nutrientId": 1062,
+      "nutrientName": "Energy",
+      "nutrientNumber": "268",
+      "unitName": "kJ",
+      "value": 192
+     },
+     {
+      "nutrientId": 1005,
+      "nutrientName": "carbs",
+      "unitName": "G",
+      "value": 10.8
+     },
+     {
+      "nutrientId": 2000,
+      "nutrientName": "sugar",
+      "unitName": "G",
+      "value": 8.75
+     },
+     {
+      "nutrientId": 1093,
+      "nutrientName": "sodium",
+      "unitName": "MG",
+      "value": 4
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="FoodTally">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="description" content="FoodTally: a simple calorie counter with daily history and weight tracking.">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <title>FoodTally</title>
+</head>
+<body>
+  <main id="screen" aria-live="polite"></main>
+
+  <nav id="tabbar" aria-label="Sections">
+    <button class="tab" data-action="tab" data-tab="today">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5v6.5a2 2 0 0 0 2 2v10.5M4 2.5V8M8 2.5V8M18 2.5c-2.2 0-3.5 3-3.5 7.5H18v11.5"/></svg>
+      <span>Today</span>
+    </button>
+    <button class="tab" data-action="tab" data-tab="history">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="16" rx="3"/><path d="M3.5 9.5h17M8 2.5v4M16 2.5v4"/></svg>
+      <span>History</span>
+    </button>
+    <button class="tab" data-action="tab" data-tab="progress">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5h17M4.5 16l5-5.5 4 3.5 6-7"/><path d="M15.5 7h4v4"/></svg>
+      <span>Progress</span>
+    </button>
+    <button class="tab" data-action="tab" data-tab="settings">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h9M17 6.5h3M4 12h3M11 12h9M4 17.5h11M19 17.5h1"/><circle cx="15" cy="6.5" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="17.5" r="2"/></svg>
+      <span>Settings</span>
+    </button>
+  </nav>
+
+  <div id="sheet-root"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <input type="file" id="restore-input" accept="application/json,.json" hidden>
+
+  <script src="app.js"></script>
+</body>
+</html>

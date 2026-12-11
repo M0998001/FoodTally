@@ -1,0 +1,27 @@
+name: Live site check
+
+# Runs after GitHub Pages publishes the site (and on demand): loads the real published app and
+# checks that the page, every versioned app file, the food list and the icons are served, and
+# that the app starts with all four tabs and no errors.
+on:
+  workflow_run:
+    workflows: ["pages build and deployment"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - name: Wait for the CDN to pick up the new version
+        run: sleep 60
+      - run: python tests/live_check.py https://m0998001.github.io/FoodTally/
