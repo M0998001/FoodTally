@@ -1889,6 +1889,10 @@ async function setupServiceWorker() {
   }
   const reg = swRegistration;
   if (!reg) return; // some browsers/settings block service workers: the app still works online
+  const claimIfNeeded = () => {
+    if (!navigator.serviceWorker.controller && reg.active) reg.active.postMessage({ type: 'CLAIM' });
+  };
+  navigator.serviceWorker.ready.then(claimIfNeeded).catch(() => {});
   if (reg.waiting && navigator.serviceWorker.controller) handleWaiting(reg.waiting);
   reg.addEventListener('updatefound', () => {
     const w = reg.installing;

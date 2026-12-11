@@ -48,6 +48,8 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('message', (event) => {
   const msg = event.data || {};
   if (msg.type === 'SKIP_WAITING') self.skipWaiting();
+  // A page that loaded while this worker was installing asks to be taken over (enables offline use now).
+  if (msg.type === 'CLAIM') event.waitUntil(self.clients.claim());
   if (msg.type === 'GET_VERSION' && event.ports[0]) event.ports[0].postMessage({ version: VERSION });
 });
 
