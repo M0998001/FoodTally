@@ -17,9 +17,25 @@ No accounts, no ads, and your data stays on your phone.
 
 Use the Home Screen icon every time. On iPhone, the Home Screen app and a Safari tab each keep their own separate data. You can back up or restore everything from **Settings → Your data**.
 
-### Publishing the web app (one-time)
+### Publishing the web app
 
-The web app is served by GitHub Pages from the `docs/` folder. To turn it on: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main`, folder: `/docs` → Save**. The site goes live at the address above a minute or two later. After that, every push to `main` updates it automatically. When you change files in `docs/`, bump `VERSION` in `docs/sw.js` so phones pick up the new version.
+The web app is served by GitHub Pages from the `docs/` folder of `main` (Settings → Pages → Deploy from a branch → `main` / `/docs`). Every push to `main` updates the live site, so:
+
+1. Make changes on a branch and open a pull request. The **Tests** workflow runs the unit and browser tests.
+2. If you changed anything in `docs/`, set a new version so installed apps update cleanly: `python3 Tools/set_version.py 2.0.1`.
+3. Merge only when the checks are green. After Pages publishes, the **Live site check** workflow loads the real site and confirms the new version, every app file and startup.
+
+Installed apps pick up a new version on their next launch, or right away from the **Update** banner (also Settings → About → Check for updates). Saved logs are never touched by updates.
+
+### Running the tests
+
+```bash
+npm run test:unit                      # Node 20+
+pip install playwright pytest && python -m playwright install chromium
+npm run test:e2e                       # or: FOODTALLY_BROWSERS=chromium,webkit python -m pytest tests/e2e
+```
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in web app 2.0.
 
 ## Features
 
@@ -80,7 +96,8 @@ FoodTally/
 │   │   └── Components/      Shared UI pieces
 │   ├── Resources/foods.json Built-in food list (generated)
 │   └── Assets.xcassets      App icon and accent color
-├── docs/                    Web app (GitHub Pages): index.html, app.js, styles.css, sw.js, foods.json
+├── docs/                    Web app (GitHub Pages): index.html, styles.css, sw.js, foods.json, js/ modules
+├── tests/                   Unit tests (Node), browser tests (Playwright), fixtures, live-site check
 └── Tools/
     ├── foods.psv            Editable source for the built-in food list
     └── build_foods.py       Regenerates foods.json from foods.psv
@@ -99,18 +116,18 @@ name|category|serving|serving_grams|kcal|protein_g|carbs_g|fat_g|sat_fat_g|sugar
 Banana|Fruits|1 medium|118|89|1.1|22.8|0.3|0.1|12.2|2.6|1|0
 ```
 
-Leave a field empty if you don't know it. Then regenerate the JSON file for both apps:
+Leave a field empty if you don't know it. Then regenerate the JSON file for both apps (and bump the web version):
 
 ```bash
 python3 Tools/build_foods.py
-cp FoodTally/Resources/foods.json docs/foods.json
+python3 Tools/set_version.py 2.0.1
 ```
 
 The script checks for duplicates and obvious mistakes (like more sugar than total carbs) before it writes the file.
 
 ## Data and privacy
 
-Everything you log is stored on your device (SwiftData in the native app, browser storage in the web app). The app only goes online to send search text to the USDA FoodData Central API.
+Everything you log is stored on your device (SwiftData in the native app, IndexedDB in the web app). The app only goes online to send search text to the USDA FoodData Central API.
 
 ## Notes
 
