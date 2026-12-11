@@ -2,7 +2,24 @@
 
 A simple iPhone app for counting calories. Search for a food (or type in your own calorie number), log it, and FoodTally keeps a running total for the day. The counter starts over at midnight, and every day is saved so you can look back at your history. You can also log your weight each day and see how it changes alongside what you eat.
 
-Built with SwiftUI, SwiftData and Swift Charts. No accounts, no ads, and your data stays on your phone.
+FoodTally comes in two versions with the same features:
+
+- **Web app** (`docs/`): runs on any iPhone from the Home Screen, no Mac needed. **Open it: <https://m0998001.github.io/FoodTally/>**
+- **Native iOS app** (`FoodTally/`, `FoodTally.xcodeproj`): SwiftUI + SwiftData + Swift Charts, built with Xcode on a Mac.
+
+No accounts, no ads, and your data stays on your phone.
+
+## Use it on your iPhone (web app)
+
+1. Open <https://m0998001.github.io/FoodTally/> in **Safari**.
+2. Tap the **Share** button, then **Add to Home Screen**.
+3. Open FoodTally from the new Home Screen icon. It runs full-screen, works offline, and keeps your log on the device.
+
+Use the Home Screen icon every time. On iPhone, the Home Screen app and a Safari tab each keep their own separate data. You can back up or restore everything from **Settings → Your data**.
+
+### Publishing the web app (one-time)
+
+The web app is served by GitHub Pages from the `docs/` folder. To turn it on: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main`, folder: `/docs` → Save**. The site goes live at the address above a minute or two later. After that, every push to `main` updates it automatically. When you change files in `docs/`, bump `VERSION` in `docs/sw.js` so phones pick up the new version.
 
 ## Features
 
@@ -29,7 +46,7 @@ Built with SwiftUI, SwiftData and Swift Charts. No accounts, no ads, and your da
 - Xcode 16 or newer
 - iOS 17 or newer (iPhone or iPad)
 
-## Getting started
+## Native app: getting started
 
 1. Clone the repo and open `FoodTally.xcodeproj` in Xcode.
 2. Pick a simulator or your iPhone and press **Run** (⌘R).
@@ -63,6 +80,7 @@ FoodTally/
 │   │   └── Components/      Shared UI pieces
 │   ├── Resources/foods.json Built-in food list (generated)
 │   └── Assets.xcassets      App icon and accent color
+├── docs/                    Web app (GitHub Pages): index.html, app.js, styles.css, sw.js, foods.json
 └── Tools/
     ├── foods.psv            Editable source for the built-in food list
     └── build_foods.py       Regenerates foods.json from foods.psv
@@ -81,17 +99,18 @@ name|category|serving|serving_grams|kcal|protein_g|carbs_g|fat_g|sat_fat_g|sugar
 Banana|Fruits|1 medium|118|89|1.1|22.8|0.3|0.1|12.2|2.6|1|0
 ```
 
-Leave a field empty if you don't know it. Then regenerate the app's JSON file:
+Leave a field empty if you don't know it. Then regenerate the JSON file for both apps:
 
 ```bash
 python3 Tools/build_foods.py
+cp FoodTally/Resources/foods.json docs/foods.json
 ```
 
 The script checks for duplicates and obvious mistakes (like more sugar than total carbs) before it writes the file.
 
 ## Data and privacy
 
-Everything you log is stored on your device with SwiftData. The app only goes online to send search text to the USDA FoodData Central API.
+Everything you log is stored on your device (SwiftData in the native app, browser storage in the web app). The app only goes online to send search text to the USDA FoodData Central API.
 
 ## Notes
 
