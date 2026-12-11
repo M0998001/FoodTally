@@ -1,3 +1,11 @@
+## Web app 2.0.1 — nutrition accuracy
+
+- Validate USDA nutrient units and preserve missing values; prefer reported energy then specific Atwater energy.
+- Track added sugar, trans fat, potassium, calcium, iron, magnesium, vitamins C/D/B12, alcohol and caffeine when supplied.
+- Keep USDA source metadata with food snapshots and show source links; label offline food values as estimates.
+- Restore mass units for legacy beverage rows with mass-based household portions. Remaining legacy values still require source verification.
+- Preserve exact editable calorie overrides and quantities, including repeat logging. Avoid collapsing distinct USDA records.
+
 # Changelog
 
 ## Web app 2.0.0 (branch `repair/foodtally-2.0`)

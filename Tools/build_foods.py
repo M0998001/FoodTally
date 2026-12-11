@@ -43,8 +43,12 @@ def main():
                 errors.append(f"line {line_no}: {small} > {big} for '{name}'")
         food = {"name": name, "category": category, "serving": serving}
         food.update({k: v for k, v in values.items() if v is not None})
-        # Drinks are measured by volume: their serving size and per-100 values are in millilitres.
-        food["unit"] = "ml" if category == "Beverages" else "g"
+        # These legacy drink rows use mass-based household portions (not fluid volume).
+        # Other legacy drinks are approximate volume entries; never infer a density.
+        mass_drinks = {"Cola", "Lemon-lime soda", "Orange juice", "Apple juice",
+                       "Liquor (vodka, whiskey, rum, 80 proof)", "Beer (regular)",
+                       "Light beer", "Red wine", "White wine"}
+        food["unit"] = "ml" if category == "Beverages" and name not in mass_drinks else "g"
         foods.append(food)
 
     if errors:

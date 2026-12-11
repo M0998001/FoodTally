@@ -75,8 +75,8 @@ def test_grams_portion_and_switching_units(app):
 def test_drink_is_volume_based(app):
     app.open()
     app.open_add()
-    app.search("orange juice")
-    app.pick("Orange juice")
+    app.search("water")
+    app.pick("Water")
     labels = app.page.locator("[data-group=unit]").all_inner_texts()
     assert labels == ["Servings", "Millilitres"]
 

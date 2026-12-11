@@ -1,6 +1,6 @@
 // CSV exports. Unknown values are left blank (never written as 0).
-import { NUTRIENTS, entryAmountText, entryNutrients, goalFor, mealTitle, totalsByDay } from './nutrition.js?v=2.0.0';
-import { pad } from './util.js?v=2.0.0';
+import { NUTRIENTS, entryAmountText, entryNutrients, goalFor, mealTitle, totalsByDay } from './nutrition.js?v=2.0.1';
+import { pad } from './util.js?v=2.0.1';
 
 const KG_PER_LB = 0.45359237;
 

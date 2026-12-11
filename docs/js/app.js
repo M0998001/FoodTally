@@ -1,20 +1,20 @@
 // FoodTally user interface. Data rules live in nutrition.js / store.js; this file renders screens,
 // handles taps and only updates the screen after a save has really succeeded.
-import { BUILD } from './version.js?v=2.0.0';
+import { BUILD } from './version.js?v=2.0.1';
 import {
   addDays, addMonths, dayKey, daysBetween, deepClone, esc, fmtKcal, fmtNum, fmtSigned, isDayKey, monthKey, parseDay,
   parseNumber, parseQuantity, plainNumber, uid,
-} from './util.js?v=2.0.0';
+} from './util.js?v=2.0.1';
 import {
   MEALS, MEAL_IDS, NUTRIENTS, LIMITS, cleanNutrients, convertQty, entryAmountText, entryNutrients, goalFor, isPartial,
   itemFromEntry, makeEntry, mealTitle, normalizeRef, portionFactor, rollingAverage, scaleN, servingLabel, setGoalFrom,
   sumNutrients, totalsByDay, unitsFor, validateKcal, validateQty, fmtServings,
-} from './nutrition.js?v=2.0.0';
-import { createFoodList, rankFoods } from './search.js?v=2.0.0';
-import { createUsdaClient } from './usda.js?v=2.0.0';
-import { DataError, SaveError, Store, defaultState, makeBackup, parseBackup, summarize } from './store.js?v=2.0.0';
-import { dailyTotalsCsv, foodLogCsv, weightsCsv } from './csv.js?v=2.0.0';
-import { calorieChart, weightChart } from './charts.js?v=2.0.0';
+} from './nutrition.js?v=2.0.1';
+import { createFoodList, rankFoods } from './search.js?v=2.0.1';
+import { createUsdaClient } from './usda.js?v=2.0.1';
+import { DataError, SaveError, Store, defaultState, makeBackup, parseBackup, summarize } from './store.js?v=2.0.1';
+import { dailyTotalsCsv, foodLogCsv, weightsCsv } from './csv.js?v=2.0.1';
+import { calorieChart, weightChart } from './charts.js?v=2.0.1';
 
 window.__foodtallyStarted = true; // tells the startup watchdog in index.html that the code loaded
 
@@ -129,7 +129,7 @@ const shortDate = (key) => parseDay(key).toLocaleDateString(undefined, { month: 
 function fmtNutrient(totals, k, u) {
   const v = totals[k];
   if (v == null) return '—';
-  return `${fmtNum(v, v < 10 ? 1 : 0)} ${u}`;
+  return `${fmtNum(v, v < 1 ? 2 : v < 10 ? 1 : 0)} ${u}`;
 }
 
 function nutrientRows(n, { totals = false } = {}) {
@@ -299,7 +299,7 @@ function renderDiary() {
   if (entries.length) {
     h += `<div class="group-title"><span>Nutrition totals</span></div><div class="group">${nutrientRows(totals, { totals: true })}</div>`;
     if (NUTRIENTS.some((f) => isPartial(totals, f.k))) {
-      h += `<p class="footnote">“Partial” means some foods have no data for that nutrient, so the real total is higher. “—” means no food logged that nutrient.</p>`;
+      h += `<p class="footnote">“Partial” means some foods have no data for that nutrient, so the real total may be higher. “—” means no food logged that nutrient.</p>`;
     }
   }
   return h;
@@ -703,7 +703,7 @@ function refreshAddIfOpen() {
 function foodRow(item, { quick = false } = {}) {
   itemRegistry.set(item.key, item);
   const ref = normalizeRef(item);
-  const parts = [item.brand, servingLabel(ref)].filter(Boolean).join(' · ');
+  const parts = [item.brand, servingLabel(ref), item.provenance?.quality || (item.source === 'builtin' ? 'Estimated' : null)].filter(Boolean).join(' · ');
   const macros = macroLine(item.n);
   const main = `<button class="row" data-action="pick-food" data-key="${esc(item.key)}">
     <div class="grow"><div class="name">${esc(item.name)}</div><div class="sub one">${esc(parts)}</div>${macros ? `<div class="sub one">${esc(macros)}</div>` : ''}</div>
@@ -833,8 +833,8 @@ function newLogPage({ item, date, meal, entry = null }) {
     meal: entry ? entry.meal : meal || mealForNow(),
     unit: unitStart,
     qty,
-    qtyText: plainNumber(qty, unitStart === 'serving' ? 3 : 1),
-    overrideText: entry && entry.kcalOverride != null ? plainNumber(entry.kcalOverride, 0) : '',
+    qtyText: String(qty),
+    overrideText: entry ? (entry.kcalOverride == null ? '' : String(entry.kcalOverride)) : last?.kcalOverride != null ? String(last.kcalOverride) : '',
     name: entry ? entry.name : item.name,
     entryId: entry ? entry.id : null,
     legacy: entry ? !!entry.legacy : false,
@@ -879,7 +879,11 @@ PAGES.log = {
       <div class="group"><div class="row">
         <div class="grow">${editing ? `<input class="field left title" id="log-name" value="${esc(p.name)}" aria-label="Food name">` : `<div class="title">${esc(p.item.name)}</div>`}
           ${p.item.brand ? `<div class="sub">${esc(p.item.brand)}</div>` : ''}
-          <div class="sub">${esc(SOURCE_LABEL[p.item.source] || '')}${p.legacy ? ' · logged with an earlier version' : ''}</div></div>
+          <div class="sub">${esc(SOURCE_LABEL[p.item.source] || '')}${p.legacy ? ' · logged with an earlier version' : ''}</div>
+          ${p.ref.provenance?.quality ? `<div class="sub">${esc(p.ref.provenance.quality)}${p.ref.provenance.dataType ? ' · ' + esc(p.ref.provenance.dataType) : ''}</div>` : ''}
+          ${/^\d+$/.test(p.ref.provenance?.fdcId || '') ? `<a class="sub accent" href="https://fdc.nal.usda.gov/food-details/${p.ref.provenance.fdcId}/nutrients" target="_blank" rel="noopener">View USDA source #${p.ref.provenance.fdcId}</a>` : ''}
+          ${p.ref.provenance?.gtin ? `<div class="sub">UPC: ${esc(p.ref.provenance.gtin)}</div>` : ''}
+        </div>
         ${favKey ? `<button class="icon-btn star ${isFavorite(favKey) ? 'on' : ''}" data-action="toggle-fav" aria-pressed="${isFavorite(favKey)}" aria-label="Favorite">${ICONS.star}</button>` : ''}
       </div></div>
 
@@ -1113,10 +1117,10 @@ PAGES.foodEdit = {
 
 function draftFromFood(f) {
   const n = {};
-  for (const k of ['kcal', ...NUTRIENTS.map((x) => x.k)]) n[k] = f && f.n && f.n[k] != null ? plainNumber(f.n[k], 2) : '';
+  for (const k of ['kcal', ...NUTRIENTS.map((x) => x.k)]) n[k] = f && f.n && f.n[k] != null ? String(f.n[k]) : '';
   return {
     name: f ? f.name : '', brand: f && f.brand ? f.brand : '', servingName: f ? f.servingName : '1 serving',
-    servingAmount: f && f.servingAmount ? plainNumber(f.servingAmount, 2) : '', servingUnit: f && f.servingUnit ? f.servingUnit : 'g', n,
+    servingAmount: f && f.servingAmount ? String(f.servingAmount) : '', servingUnit: f && f.servingUnit ? f.servingUnit : 'g', n,
   };
 }
 
@@ -1344,7 +1348,7 @@ const actions = {
       p.unit = value;
       if (converted != null) {
         p.qty = converted; // full precision kept internally
-        p.qtyText = plainNumber(converted, value === 'serving' ? 3 : 1);
+        p.qtyText = String(converted);
       }
       renderSheetPage();
     }
@@ -1647,7 +1651,7 @@ const actions = {
 
 function setQty(p, value) {
   p.qty = value;
-  p.qtyText = plainNumber(value, p.unit === 'serving' ? 3 : 1);
+  p.qtyText = String(value);
   const input = $('#log-qty');
   if (input) input.value = p.qtyText;
   PAGES.log.validate(p);

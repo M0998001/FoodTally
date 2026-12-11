@@ -132,6 +132,6 @@ Everything you log is stored on your device (SwiftData in the native app, Indexe
 ## Notes
 
 - Nutrition values are averages and estimates. Actual products and portions vary.
-- The built-in values are approximate figures based on typical USDA data.
+- The built-in values are approximate figures based on typical USDA data, not individually verified source records. Food detail screens label these estimates explicitly. USDA search results include the original record ID and source category; branded values are manufacturer-reported. Unknown nutrient values are not inferred.
 - FoodTally isn't medical advice.
 - Food data: U.S. Department of Agriculture, Agricultural Research Service, FoodData Central.

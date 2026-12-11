@@ -1,7 +1,7 @@
 // USDA FoodData Central search client: timeout, cancellation, validation, bounded cache.
-import { cleanNutrients, scaleN } from './nutrition.js?v=2.0.0';
-import { fmtNum } from './util.js?v=2.0.0';
-import { dedupeItems } from './search.js?v=2.0.0';
+import { cleanNutrients, scaleN } from './nutrition.js?v=2.0.1';
+import { fmtNum } from './util.js?v=2.0.1';
+import { dedupeItems } from './search.js?v=2.0.1';
 
 export const USDA_URL = 'https://api.nal.usda.gov/fdc/v1/foods/search';
 export const DEMO_KEY = 'DEMO_KEY';
@@ -27,7 +27,20 @@ const MESSAGES = {
 const NID = {
   energy: [1008, 2047, 2048], protein: 1003, fat: 1004, carbs: 1005, fiber: 1079,
   sugar: 2000, sugarNLEA: 1063, sodium: 1093, chol: 1253, satFat: 1258,
+  addedSugar: 1235, transFat: 1257, potassium: 1092, calcium: 1087, iron: 1089,
+  magnesium: 1090, vitC: 1162, vitD: 1114, vitB12: 1178, alcohol: 1018, caffeine: 1057,
 };
+const GRAM_IDS = new Set([1003, 1004, 1005, 1079, 2000, 1063, 1258, 1235, 1257, 1018]);
+const MG_IDS = new Set([1093, 1253, 1092, 1087, 1089, 1090, 1162, 1057]);
+const UG_IDS = new Set([1114, 1178]);
+// Normalize only dimensionally compatible units; never guess an omitted unit.
+function normalizedValue(id, unitName, value) {
+  const unit = String(unitName || '').trim().toLowerCase().replace(/[µμ]/g, 'u');
+  const power = { g: 0, mg: -3, ug: -6, mcg: -6 }[unit];
+  if (typeof power !== 'number') return null;
+  const target = GRAM_IDS.has(id) ? 0 : MG_IDS.has(id) ? -3 : UG_IDS.has(id) ? -6 : null;
+  return target == null ? null : value * 10 ** (power - target);
+}
 
 function tidyCase(s) {
   s = String(s || '').trim();
@@ -38,44 +51,52 @@ function tidyCase(s) {
 export function parseUsdaFood(f) {
   if (!f || typeof f !== 'object' || f.fdcId == null || !f.description) return null;
   const vals = {};
-  let kcal = null;
+  const energy = new Map();
   for (const nu of Array.isArray(f.foodNutrients) ? f.foodNutrients : []) {
-    const id = Number(nu && nu.nutrientId);
-    const v = Number(nu && nu.value);
-    if (!Number.isFinite(id) || nu.value == null || !Number.isFinite(v)) continue;
+    if (!nu || typeof nu !== 'object') continue;
+    const id = Number(nu.nutrientId);
+    if (!['number', 'string'].includes(typeof nu.value) || String(nu.value).trim() === '') continue;
+    const v = Number(nu.value);
+    if (!Number.isFinite(id) || !Number.isFinite(v) || v < 0) continue;
     if (NID.energy.includes(id)) {
-      // Only kcal (some records also list kJ); prefer the standard energy value 1008.
-      if (String(nu.unitName || '').toUpperCase() === 'KCAL' && (kcal == null || id === 1008)) kcal = v;
+      if (String(nu.unitName || '').trim().toUpperCase() === 'KCAL') energy.set(id, v);
     } else {
-      vals[id] = v;
+      const converted = normalizedValue(id, nu.unitName, v);
+      if (converted != null) vals[id] = converted;
     }
   }
+  // Prefer reported energy, then food-specific Atwater, then general Atwater.
+  const kcal = energy.get(1008) ?? energy.get(2048) ?? energy.get(2047);
   if (kcal == null) return null;
 
   // Branded foods: nutrients are per 100 g or per 100 ml, matching the serving unit.
-  const rawUnit = String(f.servingSizeUnit || '').toLowerCase();
+  const branded = f.dataType === 'Branded';
+  const rawUnit = String(f.servingSizeUnit || '').trim().toLowerCase();
   const unit = ['g', 'grm', 'gm'].includes(rawUnit) ? 'g' : ['ml', 'mlt'].includes(rawUnit) ? 'ml' : null;
   const size = Number(f.servingSize);
   const per100 = cleanNutrients({
     kcal, protein: vals[NID.protein], carbs: vals[NID.carbs], fat: vals[NID.fat], satFat: vals[NID.satFat],
     sugar: vals[NID.sugar] ?? vals[NID.sugarNLEA], fiber: vals[NID.fiber], sodium: vals[NID.sodium], chol: vals[NID.chol],
+    ...Object.fromEntries(['addedSugar','transFat','potassium','calcium','iron','magnesium','vitC','vitD','vitB12','alcohol','caffeine'].map(k => [k, vals[NID[k]]])),
   });
   if (!per100) return null;
 
   let servingName = '100 g';
   let servingAmount = 100;
   let servingUnit = 'g';
-  if (unit && Number.isFinite(size) && size > 0) {
+  if (branded && unit && Number.isFinite(size) && size > 0) {
     servingAmount = size;
     servingUnit = unit;
     const household = String(f.householdServingFullText || '').trim();
     servingName = household && !/^\d+(\.\d+)?\s*(g|ml)$/i.test(household) ? household : `${fmtNum(size)} ${unit}`;
-  } else if (rawUnit && rawUnit !== 'g') {
-    // Unknown serving unit (e.g. "IU"): fall back to the per-100 g basis USDA reports.
-    servingName = '100 g';
+  } else if (branded && unit === 'ml') {
+    servingName = '100 ml';
+    servingUnit = 'ml';
+  } else if (branded && rawUnit && !unit) {
+    // Unknown basis: do not invent a mass conversion.
+    return null;
   }
 
-  const branded = f.dataType === 'Branded';
   return {
     key: 'usda:' + f.fdcId,
     name: tidyCase(f.description),
@@ -87,6 +108,7 @@ export function parseUsdaFood(f) {
     servingUnit,
     n: scaleN(per100, servingAmount / 100),
     branded,
+    provenance: { fdcId: String(f.fdcId), dataType: String(f.dataType || ''), gtin: String(f.gtinUpc || ''), publicationDate: String(f.publishedDate || f.publicationDate || ''), marketCountry: String(f.marketCountry || ''), basis: '100 ' + servingUnit, quality: branded ? 'Manufacturer reported' : 'USDA reference' },
   };
 }
 
