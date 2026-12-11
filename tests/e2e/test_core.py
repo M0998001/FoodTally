@@ -241,7 +241,7 @@ def test_weight_date_change_keeps_typed_value_and_edit_delete(app):
 
 def test_midnight_rollover(context, server):
     page = context.new_page()
-    page.clock.install(time="2026-12-10T23:59:00")
+    page.clock.install(time="2026-12-10T23:59:00-05:00")  # explicit offset: the test machine may run in UTC
     page.goto(server.url)
     page.wait_for_function("window.__foodtallyBooted === true")
     page.click(".round-btn[data-action=add-food]")
