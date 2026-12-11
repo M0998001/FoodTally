@@ -1,7 +1,5 @@
 """Food search: built-in list states and USDA online search behaviour."""
-import time
-
-from conftest import USDA_FIXTURE, fulfill_json, usda_route
+from conftest import USDA_FIXTURE, fulfill_json, slow, usda_route
 
 
 def usda_names(app):
@@ -41,8 +39,11 @@ def test_usda_branded_drink_stays_ml(app):
 def test_usda_rapid_queries_never_show_stale_results(app):
     def handler(route, q):
         if q.lower() == "chicken":
-            time.sleep(1.5)  # the older query answers last
-        fulfill_json(route, USDA_FIXTURE.get(q.lower(), {"foods": []}))
+            slow(route, app.base, 2500)  # the older query answers last
+        try:
+            fulfill_json(route, USDA_FIXTURE.get(q.lower(), {"foods": []}))
+        except Exception:
+            pass  # cancelled by the app: that's expected
 
     app.page.route("https://api.nal.usda.gov/**", usda_route(handler))
     app.open()
@@ -51,7 +52,7 @@ def test_usda_rapid_queries_never_show_stale_results(app):
     app.page.wait_for_timeout(700)  # chicken request is now in flight
     app.search("eggs")
     app.page.wait_for_function("document.querySelector('#add-results').innerText.includes('Egg, whole, raw')")
-    app.page.wait_for_timeout(1500)  # give the slow chicken answer time to arrive
+    app.page.wait_for_timeout(3000)  # give the slow chicken answer time to arrive
     text = app.page.inner_text("#add-results")
     assert "Chicken, broilers" not in text
     assert "Egg, whole, raw" in text
@@ -86,7 +87,7 @@ def test_usda_429_network_failure_no_results_and_retry(app):
 
 def test_closing_sheet_during_search_is_safe(app):
     def handler(route, q):
-        time.sleep(1.0)
+        slow(route, app.base, 1500)
         try:
             fulfill_json(route, USDA_FIXTURE.get(q.lower(), {"foods": []}))
         except Exception:
@@ -99,7 +100,7 @@ def test_closing_sheet_during_search_is_safe(app):
     app.page.wait_for_timeout(600)
     app.page.click("[data-action=sheet-close]")
     app.sheet_closed()
-    app.page.wait_for_timeout(1500)
+    app.page.wait_for_timeout(2000)
     app.open_add()
     assert app.page.input_value("#food-search") == "", "reopened sheet starts clean"
     app.assert_no_errors(allow=("api.nal.usda.gov", "Failed to load resource", "net::"))

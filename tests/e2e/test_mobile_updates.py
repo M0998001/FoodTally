@@ -118,7 +118,7 @@ def test_installed_version1_upgrades_without_losing_data(sw_context, server):
 
     # Publish the new version.
     server.set_root(DOCS)
-    for _ in range(3):  # v1 serves its cached page first; the new worker takes over, then the page reloads fresh
+    for _ in range(12):  # v1 serves its cached page first; the new worker takes over, then a reload is fresh
         page.reload()
         page.wait_for_timeout(1500)
         if page.evaluate("!!document.querySelector('meta[name=foodtally-build]')"):

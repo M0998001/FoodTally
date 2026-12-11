@@ -29,6 +29,21 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         rel = path.lstrip("/")
         return str(self.server.root / rel)
 
+    def do_GET(self):
+        # /__delay?ms=N answers after N ms; tests use it to make a mocked USDA reply slow without
+        # blocking Playwright's event handling.
+        if self.path.startswith("/__delay"):
+            import time
+            from urllib.parse import parse_qs, urlparse
+
+            ms = int(parse_qs(urlparse(self.path).query).get("ms", ["0"])[0])
+            time.sleep(ms / 1000)
+            self.send_response(204)
+            self.send_header("Access-Control-Allow-Origin", "*")
+            self.end_headers()
+            return
+        super().do_GET()
+
     def send_head(self):
         # Like GitHub Pages (content ETags), never answer 304 just because a file's timestamp is
         # older: when tests swap site versions, a changed file must be served.
@@ -164,6 +179,14 @@ def usda_route(handler):
         handler(route, q)
 
     return _route
+
+
+def slow(route, server_url, ms):
+    """Waits ms milliseconds (on the test server) while letting Playwright keep working."""
+    try:
+        route.fetch(url=f"{server_url}__delay?ms={ms}")
+    except Exception:  # the page may have cancelled the request meanwhile
+        pass
 
 
 def fulfill_json(route, body, status=200):

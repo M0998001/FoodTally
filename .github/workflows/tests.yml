@@ -33,6 +33,16 @@ jobs:
           python-version: "3.12"
       - run: pip install playwright pytest
       - run: python -m playwright install --with-deps ${{ matrix.browser }}
-      - run: python -m pytest tests/e2e -q -rs
+      - run: python -m pytest tests/e2e -q -rs --junitxml=e2e-results.xml
         env:
           FOODTALLY_BROWSERS: ${{ matrix.browser }}
+      - name: Report failed tests as annotations
+        if: failure()
+        run: |
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+          for case in ET.parse("e2e-results.xml").iter("testcase"):
+              for bad in list(case.iter("failure")) + list(case.iter("error")):
+                  msg = (bad.get("message") or "").replace("\n", " ")[:300]
+                  print(f"::error title={case.get('name')}::{msg}")
+          PY
